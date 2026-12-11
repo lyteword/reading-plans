@@ -7,8 +7,6 @@ weight: 1
 layout: single-section
 ---
 
-# Read the Bible in One Year
-
 The One Year Bible Reading Plan is a structured, 52-week schedule that guides readers through the entire Bible with readings six days a week, from Monday to Saturday. By pairing daily passages from the Psalms, the Old Testament, the New Testament, and Proverbs, this plan offers a balanced and manageable rhythm for year-long scripture study.
 
 ## Overview
