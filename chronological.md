@@ -130,7 +130,7 @@ This month focuses on the remaining journeys of the Israelites in Numbers, the f
 
 ## April
 
-This month's reading covers the end of Joshua, the period of the Judges, Ruth, and the early reign of King Saul and King David.
+This month's reading covers the end of Joshua, the period of the Judges, Ruth, the genealogies of 1 Chronicles, and the early reigns of King Saul and King David.
 
 | Day | Readings |
 | --- | --- |
@@ -145,25 +145,25 @@ This month's reading covers the end of Joshua, the period of the Judges, Ruth, a
 | 9 | [Judges 16](/bible/bsb/judges/chapter-16/), [Judges 17](/bible/bsb/judges/chapter-17/), [Judges 18](/bible/bsb/judges/chapter-18/) |
 | 10 | [Judges 19](/bible/bsb/judges/chapter-19/), [Judges 20](/bible/bsb/judges/chapter-20/), [Judges 21](/bible/bsb/judges/chapter-21/) |
 | 11 | [Ruth 1](/bible/bsb/ruth/chapter-1/), [Ruth 2](/bible/bsb/ruth/chapter-2/), [Ruth 3](/bible/bsb/ruth/chapter-3/), [Ruth 4](/bible/bsb/ruth/chapter-4/) |
-| 12 | [1-Samuel 1](/bible/bsb/1-samuel/chapter-1/), [1-Samuel 2](/bible/bsb/1-samuel/chapter-2/), [1-Samuel 3](/bible/bsb/1-samuel/chapter-3/) |
-| 13 | [1-Samuel 4](/bible/bsb/1-samuel/chapter-4/), [1-Samuel 5](/bible/bsb/1-samuel/chapter-5/), [1-Samuel 6](/bible/bsb/1-samuel/chapter-6/), [1-Samuel 7](/bible/bsb/1-samuel/chapter-7/) |
-| 14 | [1-Samuel 8](/bible/bsb/1-samuel/chapter-8/), [1-Samuel 9](/bible/bsb/1-samuel/chapter-9/), [1-Samuel 10](/bible/bsb/1-samuel/chapter-10/) |
-| 15 | [1-Samuel 11](/bible/bsb/1-samuel/chapter-11/), [1-Samuel 12](/bible/bsb/1-samuel/chapter-12/), [1-Samuel 13](/bible/bsb/1-samuel/chapter-13/) |
-| 16 | [1-Samuel 14](/bible/bsb/1-samuel/chapter-14/), [1-Samuel 15](/bible/bsb/1-samuel/chapter-15/) |
-| 17 | [1-Samuel 16](/bible/bsb/1-samuel/chapter-16/), [1-Samuel 17](/bible/bsb/1-samuel/chapter-17/) |
-| 18 | [1-Samuel 18](/bible/bsb/1-samuel/chapter-18/), [1-Samuel 19](/bible/bsb/1-samuel/chapter-19/), [Psalms 59](/bible/bsb/psalms/psalm-59/) |
-| 19 | [1-Samuel 20](/bible/bsb/1-samuel/chapter-20/), [1-Samuel 21](/bible/bsb/1-samuel/chapter-21/), [Psalms 34](/bible/bsb/psalms/psalm-34/) |
-| 20 | [1-Samuel 22](/bible/bsb/1-samuel/chapter-22/), [1-Samuel 23](/bible/bsb/1-samuel/chapter-23/), [Psalms 52](/bible/bsb/psalms/psalm-52/), [Psalms 142](/bible/bsb/psalms/psalm-142/) |
-| 21 | [1-Samuel 24](/bible/bsb/1-samuel/chapter-24/), [Psalms 57](/bible/bsb/psalms/psalm-57/) |
-| 22 | [1-Samuel 25](/bible/bsb/1-samuel/chapter-25/), [1-Samuel 26](/bible/bsb/1-samuel/chapter-26/) |
-| 23 | [1-Samuel 27](/bible/bsb/1-samuel/chapter-27/), [1-Samuel 28](/bible/bsb/1-samuel/chapter-28/), [1-Samuel 29](/bible/bsb/1-samuel/chapter-29/) |
-| 24 | [1-Samuel 30](/bible/bsb/1-samuel/chapter-30/), [1-Samuel 31](/bible/bsb/1-samuel/chapter-31/), [1-Chronicles 10](/bible/bsb/1-chronicles/chapter-10/) |
-| 25 | [2-Samuel 1](/bible/bsb/2-samuel/chapter-1/), [2-Samuel 2](/bible/bsb/2-samuel/chapter-2/) |
-| 26 | [2-Samuel 3](/bible/bsb/2-samuel/chapter-3/), [2-Samuel 4](/bible/bsb/2-samuel/chapter-4/) |
-| 27 | [2-Samuel 5](/bible/bsb/2-samuel/chapter-5/), [1-Chronicles 11](/bible/bsb/1-chronicles/chapter-11/), [1-Chronicles 12](/bible/bsb/1-chronicles/chapter-12/) |
-| 28 | [2-Samuel 6](/bible/bsb/2-samuel/chapter-6/), [1-Chronicles 13](/bible/bsb/1-chronicles/chapter-13/), [1-Chronicles 14](/bible/bsb/1-chronicles/chapter-14/), [1-Chronicles 15](/bible/bsb/1-chronicles/chapter-15/), [1-Chronicles 16](/bible/bsb/1-chronicles/chapter-16/), [Psalms 96](/bible/bsb/psalms/psalm-96/) |
-| 29 | [2-Samuel 7](/bible/bsb/2-samuel/chapter-7/), [1-Chronicles 17](/bible/bsb/1-chronicles/chapter-17/), [Psalms 89](/bible/bsb/psalms/psalm-89/) |
-| 30 | [2-Samuel 8](/bible/bsb/2-samuel/chapter-8/), [2-Samuel 9](/bible/bsb/2-samuel/chapter-9/), [1-Chronicles 18](/bible/bsb/1-chronicles/chapter-18/) |
+| 12 | [1 Samuel 1](/bible/bsb/1-samuel/chapter-1/), [1 Samuel 2](/bible/bsb/1-samuel/chapter-2/), [1 Samuel 3](/bible/bsb/1-samuel/chapter-3/) |
+| 13 | [1 Samuel 4](/bible/bsb/1-samuel/chapter-4/), [1 Samuel 5](/bible/bsb/1-samuel/chapter-5/), [1 Samuel 6](/bible/bsb/1-samuel/chapter-6/), [1 Samuel 7](/bible/bsb/1-samuel/chapter-7/) |
+| 14 | [1 Samuel 8](/bible/bsb/1-samuel/chapter-8/), [1 Samuel 9](/bible/bsb/1-samuel/chapter-9/), [1 Samuel 10](/bible/bsb/1-samuel/chapter-10/) |
+| 15 | [1 Samuel 11](/bible/bsb/1-samuel/chapter-11/), [1 Samuel 12](/bible/bsb/1-samuel/chapter-12/), [1 Samuel 13](/bible/bsb/1-samuel/chapter-13/) |
+| 16 | [1 Samuel 14](/bible/bsb/1-samuel/chapter-14/), [1 Samuel 15](/bible/bsb/1-samuel/chapter-15/) |
+| 17 | [1 Samuel 16](/bible/bsb/1-samuel/chapter-16/), [1 Samuel 17](/bible/bsb/1-samuel/chapter-17/) |
+| 18 | [1 Samuel 18](/bible/bsb/1-samuel/chapter-18/), [1 Samuel 19](/bible/bsb/1-samuel/chapter-19/), [Psalms 59](/bible/bsb/psalms/psalm-59/) |
+| 19 | [1 Samuel 20](/bible/bsb/1-samuel/chapter-20/), [1 Samuel 21](/bible/bsb/1-samuel/chapter-21/), [Psalms 34](/bible/bsb/psalms/psalm-34/) |
+| 20 | [1 Samuel 22](/bible/bsb/1-samuel/chapter-22/), [1 Samuel 23](/bible/bsb/1-samuel/chapter-23/), [Psalms 52](/bible/bsb/psalms/psalm-52/), [Psalms 142](/bible/bsb/psalms/psalm-142/) |
+| 21 | [1 Samuel 24](/bible/bsb/1-samuel/chapter-24/), [Psalms 57](/bible/bsb/psalms/psalm-57/) |
+| 22 | [1 Samuel 25](/bible/bsb/1-samuel/chapter-25/), [1 Samuel 26](/bible/bsb/1-samuel/chapter-26/), [1 Samuel 27](/bible/bsb/1-samuel/chapter-27/) |
+| 23 | [1 Samuel 28](/bible/bsb/1-samuel/chapter-28/), [1 Samuel 29](/bible/bsb/1-samuel/chapter-29/), [1 Samuel 30](/bible/bsb/1-samuel/chapter-30/), [1 Samuel 31](/bible/bsb/1-samuel/chapter-31/), [1 Chronicles 10](/bible/bsb/1-chronicles/chapter-10/) |
+| 24 | [1 Chronicles 1](/bible/bsb/1-chronicles/chapter-1/), [1 Chronicles 2](/bible/bsb/1-chronicles/chapter-2/), [1 Chronicles 3](/bible/bsb/1-chronicles/chapter-3/) |
+| 25 | [1 Chronicles 4](/bible/bsb/1-chronicles/chapter-4/), [1 Chronicles 5](/bible/bsb/1-chronicles/chapter-5/), [1 Chronicles 6](/bible/bsb/1-chronicles/chapter-6/) |
+| 26 | [1 Chronicles 7](/bible/bsb/1-chronicles/chapter-7/), [1 Chronicles 8](/bible/bsb/1-chronicles/chapter-8/), [1 Chronicles 9](/bible/bsb/1-chronicles/chapter-9/) |
+| 27 | [2 Samuel 1](/bible/bsb/2-samuel/chapter-1/), [2 Samuel 2](/bible/bsb/2-samuel/chapter-2/), [2 Samuel 3](/bible/bsb/2-samuel/chapter-3/) |
+| 28 | [2 Samuel 4](/bible/bsb/2-samuel/chapter-4/), [2 Samuel 5](/bible/bsb/2-samuel/chapter-5/), [1 Chronicles 11](/bible/bsb/1-chronicles/chapter-11/), [1 Chronicles 12](/bible/bsb/1-chronicles/chapter-12/) |
+| 29 | [2 Samuel 6](/bible/bsb/2-samuel/chapter-6/), [1 Chronicles 13](/bible/bsb/1-chronicles/chapter-13/), [1 Chronicles 14](/bible/bsb/1-chronicles/chapter-14/), [1 Chronicles 15](/bible/bsb/1-chronicles/chapter-15/), [1 Chronicles 16](/bible/bsb/1-chronicles/chapter-16/), [Psalms 96](/bible/bsb/psalms/psalm-96/) |
+| 30 | [2 Samuel 7](/bible/bsb/2-samuel/chapter-7/), [2 Samuel 8](/bible/bsb/2-samuel/chapter-8/), [2 Samuel 9](/bible/bsb/2-samuel/chapter-9/), [1 Chronicles 17](/bible/bsb/1-chronicles/chapter-17/), [1 Chronicles 18](/bible/bsb/1-chronicles/chapter-18/), [Psalms 89](/bible/bsb/psalms/psalm-89/) |
 
 ## May
 
@@ -171,19 +171,19 @@ Reading continues with King David, King Solomon, and the wisdom literature of So
 
 | Day | Readings |
 | --- | --- |
-| 1 | [2-Samuel 10](/bible/bsb/2-samuel/chapter-10/), [1-Chronicles 19](/bible/bsb/1-chronicles/chapter-19/), [Psalms 20](/bible/bsb/psalms/psalm-20/) |
-| 2 | [2-Samuel 11](/bible/bsb/2-samuel/chapter-11/), [2-Samuel 12](/bible/bsb/2-samuel/chapter-12/), [Psalms 51](/bible/bsb/psalms/psalm-51/) |
-| 3 | [2-Samuel 13](/bible/bsb/2-samuel/chapter-13/), [2-Samuel 14](/bible/bsb/2-samuel/chapter-14/) |
-| 4 | [2-Samuel 15](/bible/bsb/2-samuel/chapter-15/), [2-Samuel 16](/bible/bsb/2-samuel/chapter-16/), [Psalms 3](/bible/bsb/psalms/psalm-3/) |
-| 5 | [2-Samuel 17](/bible/bsb/2-samuel/chapter-17/), [2-Samuel 18](/bible/bsb/2-samuel/chapter-18/), [Psalms 63](/bible/bsb/psalms/psalm-63/) |
-| 6 | [2-Samuel 19](/bible/bsb/2-samuel/chapter-19/), [2-Samuel 20](/bible/bsb/2-samuel/chapter-20/) |
-| 7 | [2-Samuel 21](/bible/bsb/2-samuel/chapter-21/), [2-Samuel 22](/bible/bsb/2-samuel/chapter-22/), [Psalms 18](/bible/bsb/psalms/psalm-18/) |
-| 8 | [2-Samuel 23](/bible/bsb/2-samuel/chapter-23/), [2-Samuel 24](/bible/bsb/2-samuel/chapter-24/), [1-Chronicles 21](/bible/bsb/1-chronicles/chapter-21/) |
-| 9 | [1-Chronicles 22](/bible/bsb/1-chronicles/chapter-22/), [1-Chronicles 23](/bible/bsb/1-chronicles/chapter-23/), [1-Chronicles 24](/bible/bsb/1-chronicles/chapter-24/) |
-| 10 | [1-Chronicles 25](/bible/bsb/1-chronicles/chapter-25/), [1-Chronicles 26](/bible/bsb/1-chronicles/chapter-26/), [1-Chronicles 27](/bible/bsb/1-chronicles/chapter-27/) |
-| 11 | [1-Kings 1](/bible/bsb/1-kings/chapter-1/), [1-Chronicles 28](/bible/bsb/1-chronicles/chapter-28/), [1-Chronicles 29](/bible/bsb/1-chronicles/chapter-29/) |
-| 12 | [1-Kings 2](/bible/bsb/1-kings/chapter-2/), [Psalms 72](/bible/bsb/psalms/psalm-72/) |
-| 13 | [1-Kings 3](/bible/bsb/1-kings/chapter-3/), [2-Chronicles 1](/bible/bsb/2-chronicles/chapter-1/) |
+| 1 | [2 Samuel 10](/bible/bsb/2-samuel/chapter-10/), [1 Chronicles 19](/bible/bsb/1-chronicles/chapter-19/), [Psalms 20](/bible/bsb/psalms/psalm-20/) |
+| 2 | [2 Samuel 11](/bible/bsb/2-samuel/chapter-11/), [2 Samuel 12](/bible/bsb/2-samuel/chapter-12/), [Psalms 51](/bible/bsb/psalms/psalm-51/), [1 Chronicles 20](/bible/bsb/1-chronicles/chapter-20/) |
+| 3 | [2 Samuel 13](/bible/bsb/2-samuel/chapter-13/), [2 Samuel 14](/bible/bsb/2-samuel/chapter-14/) |
+| 4 | [2 Samuel 15](/bible/bsb/2-samuel/chapter-15/), [2 Samuel 16](/bible/bsb/2-samuel/chapter-16/), [Psalms 3](/bible/bsb/psalms/psalm-3/) |
+| 5 | [2 Samuel 17](/bible/bsb/2-samuel/chapter-17/), [2 Samuel 18](/bible/bsb/2-samuel/chapter-18/), [Psalms 63](/bible/bsb/psalms/psalm-63/) |
+| 6 | [2 Samuel 19](/bible/bsb/2-samuel/chapter-19/), [2 Samuel 20](/bible/bsb/2-samuel/chapter-20/) |
+| 7 | [2 Samuel 21](/bible/bsb/2-samuel/chapter-21/), [2 Samuel 22](/bible/bsb/2-samuel/chapter-22/), [Psalms 18](/bible/bsb/psalms/psalm-18/) |
+| 8 | [2 Samuel 23](/bible/bsb/2-samuel/chapter-23/), [2 Samuel 24](/bible/bsb/2-samuel/chapter-24/), [1 Chronicles 21](/bible/bsb/1-chronicles/chapter-21/) |
+| 9 | [1 Chronicles 22](/bible/bsb/1-chronicles/chapter-22/), [1 Chronicles 23](/bible/bsb/1-chronicles/chapter-23/), [1 Chronicles 24](/bible/bsb/1-chronicles/chapter-24/) |
+| 10 | [1 Chronicles 25](/bible/bsb/1-chronicles/chapter-25/), [1 Chronicles 26](/bible/bsb/1-chronicles/chapter-26/), [1 Chronicles 27](/bible/bsb/1-chronicles/chapter-27/) |
+| 11 | [1 Kings 1](/bible/bsb/1-kings/chapter-1/), [1 Chronicles 28](/bible/bsb/1-chronicles/chapter-28/), [1 Chronicles 29](/bible/bsb/1-chronicles/chapter-29/) |
+| 12 | [1 Kings 2](/bible/bsb/1-kings/chapter-2/), [Psalms 72](/bible/bsb/psalms/psalm-72/) |
+| 13 | [1 Kings 3](/bible/bsb/1-kings/chapter-3/), [2 Chronicles 1](/bible/bsb/2-chronicles/chapter-1/) |
 | 14 | [Song of Solomon 1](/bible/bsb/song-of-solomon/chapter-1/), [Song of Solomon 2](/bible/bsb/song-of-solomon/chapter-2/), [Song of Solomon 3](/bible/bsb/song-of-solomon/chapter-3/), [Song of Solomon 4](/bible/bsb/song-of-solomon/chapter-4/) |
 | 15 | [Song of Solomon 5](/bible/bsb/song-of-solomon/chapter-5/), [Song of Solomon 6](/bible/bsb/song-of-solomon/chapter-6/), [Song of Solomon 7](/bible/bsb/song-of-solomon/chapter-7/), [Song of Solomon 8](/bible/bsb/song-of-solomon/chapter-8/) |
 | 16 | [Proverbs 1](/bible/bsb/proverbs/chapter-1/), [Proverbs 2](/bible/bsb/proverbs/chapter-2/), [Proverbs 3](/bible/bsb/proverbs/chapter-3/) |
@@ -200,8 +200,8 @@ Reading continues with King David, King Solomon, and the wisdom literature of So
 | 27 | [Ecclesiastes 1](/bible/bsb/ecclesiastes/chapter-1/), [Ecclesiastes 2](/bible/bsb/ecclesiastes/chapter-2/), [Ecclesiastes 3](/bible/bsb/ecclesiastes/chapter-3/), [Ecclesiastes 4](/bible/bsb/ecclesiastes/chapter-4/) |
 | 28 | [Ecclesiastes 5](/bible/bsb/ecclesiastes/chapter-5/), [Ecclesiastes 6](/bible/bsb/ecclesiastes/chapter-6/), [Ecclesiastes 7](/bible/bsb/ecclesiastes/chapter-7/), [Ecclesiastes 8](/bible/bsb/ecclesiastes/chapter-8/) |
 | 29 | [Ecclesiastes 9](/bible/bsb/ecclesiastes/chapter-9/), [Ecclesiastes 10](/bible/bsb/ecclesiastes/chapter-10/), [Ecclesiastes 11](/bible/bsb/ecclesiastes/chapter-11/), [Ecclesiastes 12](/bible/bsb/ecclesiastes/chapter-12/) |
-| 30 | [1-Kings 4](/bible/bsb/1-kings/chapter-4/), [1-Kings 5](/bible/bsb/1-kings/chapter-5/), [2-Chronicles 2](/bible/bsb/2-chronicles/chapter-2/) |
-| 31 | [1-Kings 6](/bible/bsb/1-kings/chapter-6/), [2-Chronicles 3](/bible/bsb/2-chronicles/chapter-3/) |
+| 30 | [1 Kings 4](/bible/bsb/1-kings/chapter-4/), [1 Kings 5](/bible/bsb/1-kings/chapter-5/), [2 Chronicles 2](/bible/bsb/2-chronicles/chapter-2/) |
+| 31 | [1 Kings 6](/bible/bsb/1-kings/chapter-6/), [2 Chronicles 3](/bible/bsb/2-chronicles/chapter-3/) |
 
 ## June
 
@@ -209,32 +209,32 @@ This month focuses on the divided kingdom of Israel and Judah, the ministry of E
 
 | Day | Readings |
 | --- | --- |
-| 1 | [1-Kings 7](/bible/bsb/1-kings/chapter-7/), [2-Chronicles 4](/bible/bsb/2-chronicles/chapter-4/) |
-| 2 | [1-Kings 8](/bible/bsb/1-kings/chapter-8/), [2-Chronicles 5](/bible/bsb/2-chronicles/chapter-5/), [2-Chronicles 6](/bible/bsb/2-chronicles/chapter-6/) |
-| 3 | [1-Kings 9](/bible/bsb/1-kings/chapter-9/), [2-Chronicles 7](/bible/bsb/2-chronicles/chapter-7/) |
-| 4 | [1-Kings 10](/bible/bsb/1-kings/chapter-10/), [1-Kings 11](/bible/bsb/1-kings/chapter-11/), [2-Chronicles 8](/bible/bsb/2-chronicles/chapter-8/), [2-Chronicles 9](/bible/bsb/2-chronicles/chapter-9/) |
-| 5 | [1-Kings 12](/bible/bsb/1-kings/chapter-12/), [2-Chronicles 10](/bible/bsb/2-chronicles/chapter-10/), [2-Chronicles 11](/bible/bsb/2-chronicles/chapter-11/) |
-| 6 | [1-Kings 13](/bible/bsb/1-kings/chapter-13/), [1-Kings 14](/bible/bsb/1-kings/chapter-14/), [2-Chronicles 12](/bible/bsb/2-chronicles/chapter-12/) |
-| 7 | [1-Kings 15](/bible/bsb/1-kings/chapter-15/), [2-Chronicles 13](/bible/bsb/2-chronicles/chapter-13/), [2-Chronicles 14](/bible/bsb/2-chronicles/chapter-14/), [2-Chronicles 15](/bible/bsb/2-chronicles/chapter-15/), [2-Chronicles 16](/bible/bsb/2-chronicles/chapter-16/) |
-| 8 | [1-Kings 16](/bible/bsb/1-kings/chapter-16/) |
-| 9 | [1-Kings 17](/bible/bsb/1-kings/chapter-17/), [1-Kings 18](/bible/bsb/1-kings/chapter-18/) |
-| 10 | [1-Kings 19](/bible/bsb/1-kings/chapter-19/), [1-Kings 20](/bible/bsb/1-kings/chapter-20/) |
-| 11 | [1-Kings 21](/bible/bsb/1-kings/chapter-21/), [1-Kings 22](/bible/bsb/1-kings/chapter-22/), [2-Chronicles 17](/bible/bsb/2-chronicles/chapter-17/), [2-Chronicles 18](/bible/bsb/2-chronicles/chapter-18/) |
-| 12 | [2-Kings 1](/bible/bsb/2-kings/chapter-1/), [2-Kings 2](/bible/bsb/2-kings/chapter-2/) |
-| 13 | [2-Kings 3](/bible/bsb/2-kings/chapter-3/), [2-Kings 4](/bible/bsb/2-kings/chapter-4/) |
-| 14 | [2-Kings 5](/bible/bsb/2-kings/chapter-5/), [2-Kings 6](/bible/bsb/2-kings/chapter-6/) |
-| 15 | [2-Kings 7](/bible/bsb/2-kings/chapter-7/), [2-Kings 8](/bible/bsb/2-kings/chapter-8/), [2-Chronicles 21](/bible/bsb/2-chronicles/chapter-21/) |
-| 16 | [2-Kings 9](/bible/bsb/2-kings/chapter-9/), [2-Kings 10](/bible/bsb/2-kings/chapter-10/) |
-| 17 | [2-Kings 11](/bible/bsb/2-kings/chapter-11/), [2-Kings 12](/bible/bsb/2-kings/chapter-12/), [2-Chronicles 22](/bible/bsb/2-chronicles/chapter-22/), [2-Chronicles 23](/bible/bsb/2-chronicles/chapter-23/), [2-Chronicles 24](/bible/bsb/2-chronicles/chapter-24/) |
+| 1 | [1 Kings 7](/bible/bsb/1-kings/chapter-7/), [2 Chronicles 4](/bible/bsb/2-chronicles/chapter-4/) |
+| 2 | [1 Kings 8](/bible/bsb/1-kings/chapter-8/), [2 Chronicles 5](/bible/bsb/2-chronicles/chapter-5/), [2 Chronicles 6](/bible/bsb/2-chronicles/chapter-6/) |
+| 3 | [1 Kings 9](/bible/bsb/1-kings/chapter-9/), [2 Chronicles 7](/bible/bsb/2-chronicles/chapter-7/) |
+| 4 | [1 Kings 10](/bible/bsb/1-kings/chapter-10/), [1 Kings 11](/bible/bsb/1-kings/chapter-11/), [2 Chronicles 8](/bible/bsb/2-chronicles/chapter-8/), [2 Chronicles 9](/bible/bsb/2-chronicles/chapter-9/) |
+| 5 | [1 Kings 12](/bible/bsb/1-kings/chapter-12/), [2 Chronicles 10](/bible/bsb/2-chronicles/chapter-10/), [2 Chronicles 11](/bible/bsb/2-chronicles/chapter-11/) |
+| 6 | [1 Kings 13](/bible/bsb/1-kings/chapter-13/), [1 Kings 14](/bible/bsb/1-kings/chapter-14/), [2 Chronicles 12](/bible/bsb/2-chronicles/chapter-12/) |
+| 7 | [1 Kings 15](/bible/bsb/1-kings/chapter-15/), [2 Chronicles 13](/bible/bsb/2-chronicles/chapter-13/), [2 Chronicles 14](/bible/bsb/2-chronicles/chapter-14/), [2 Chronicles 15](/bible/bsb/2-chronicles/chapter-15/), [2 Chronicles 16](/bible/bsb/2-chronicles/chapter-16/) |
+| 8 | [1 Kings 16](/bible/bsb/1-kings/chapter-16/) |
+| 9 | [1 Kings 17](/bible/bsb/1-kings/chapter-17/), [1 Kings 18](/bible/bsb/1-kings/chapter-18/) |
+| 10 | [1 Kings 19](/bible/bsb/1-kings/chapter-19/), [1 Kings 20](/bible/bsb/1-kings/chapter-20/) |
+| 11 | [1 Kings 21](/bible/bsb/1-kings/chapter-21/), [1 Kings 22](/bible/bsb/1-kings/chapter-22/), [2 Chronicles 17](/bible/bsb/2-chronicles/chapter-17/), [2 Chronicles 18](/bible/bsb/2-chronicles/chapter-18/) |
+| 12 | [2 Kings 1](/bible/bsb/2-kings/chapter-1/), [2 Kings 2](/bible/bsb/2-kings/chapter-2/), [2 Chronicles 19](/bible/bsb/2-chronicles/chapter-19/), [2 Chronicles 20](/bible/bsb/2-chronicles/chapter-20/) |
+| 13 | [2 Kings 3](/bible/bsb/2-kings/chapter-3/), [2 Kings 4](/bible/bsb/2-kings/chapter-4/) |
+| 14 | [2 Kings 5](/bible/bsb/2-kings/chapter-5/), [2 Kings 6](/bible/bsb/2-kings/chapter-6/) |
+| 15 | [2 Kings 7](/bible/bsb/2-kings/chapter-7/), [2 Kings 8](/bible/bsb/2-kings/chapter-8/), [2 Chronicles 21](/bible/bsb/2-chronicles/chapter-21/) |
+| 16 | [2 Kings 9](/bible/bsb/2-kings/chapter-9/), [2 Kings 10](/bible/bsb/2-kings/chapter-10/) |
+| 17 | [2 Kings 11](/bible/bsb/2-kings/chapter-11/), [2 Kings 12](/bible/bsb/2-kings/chapter-12/), [2 Chronicles 22](/bible/bsb/2-chronicles/chapter-22/), [2 Chronicles 23](/bible/bsb/2-chronicles/chapter-23/), [2 Chronicles 24](/bible/bsb/2-chronicles/chapter-24/) |
 | 18 | [Joel 1](/bible/bsb/joel/chapter-1/), [Joel 2](/bible/bsb/joel/chapter-2/), [Joel 3](/bible/bsb/joel/chapter-3/) |
-| 19 | [2-Kings 13](/bible/bsb/2-kings/chapter-13/), [2-Kings 14](/bible/bsb/2-kings/chapter-14/), [2-Chronicles 25](/bible/bsb/2-chronicles/chapter-25/) |
+| 19 | [2 Kings 13](/bible/bsb/2-kings/chapter-13/), [2 Kings 14](/bible/bsb/2-kings/chapter-14/), [2 Chronicles 25](/bible/bsb/2-chronicles/chapter-25/) |
 | 20 | [Jonah 1](/bible/bsb/jonah/chapter-1/), [Jonah 2](/bible/bsb/jonah/chapter-2/), [Jonah 3](/bible/bsb/jonah/chapter-3/), [Jonah 4](/bible/bsb/jonah/chapter-4/) |
 | 21 | [Amos 1](/bible/bsb/amos/chapter-1/), [Amos 2](/bible/bsb/amos/chapter-2/), [Amos 3](/bible/bsb/amos/chapter-3/), [Amos 4](/bible/bsb/amos/chapter-4/) |
 | 22 | [Amos 5](/bible/bsb/amos/chapter-5/), [Amos 6](/bible/bsb/amos/chapter-6/), [Amos 7](/bible/bsb/amos/chapter-7/), [Amos 8](/bible/bsb/amos/chapter-8/), [Amos 9](/bible/bsb/amos/chapter-9/) |
 | 23 | [Hosea 1](/bible/bsb/hosea/chapter-1/), [Hosea 2](/bible/bsb/hosea/chapter-2/), [Hosea 3](/bible/bsb/hosea/chapter-3/), [Hosea 4](/bible/bsb/hosea/chapter-4/), [Hosea 5](/bible/bsb/hosea/chapter-5/) |
 | 24 | [Hosea 6](/bible/bsb/hosea/chapter-6/), [Hosea 7](/bible/bsb/hosea/chapter-7/), [Hosea 8](/bible/bsb/hosea/chapter-8/), [Hosea 9](/bible/bsb/hosea/chapter-9/), [Hosea 10](/bible/bsb/hosea/chapter-10/) |
 | 25 | [Hosea 11](/bible/bsb/hosea/chapter-11/), [Hosea 12](/bible/bsb/hosea/chapter-12/), [Hosea 13](/bible/bsb/hosea/chapter-13/), [Hosea 14](/bible/bsb/hosea/chapter-14/) |
-| 26 | [2-Kings 15](/bible/bsb/2-kings/chapter-15/), [2-Chronicles 26](/bible/bsb/2-chronicles/chapter-26/) |
+| 26 | [2 Kings 15](/bible/bsb/2-kings/chapter-15/), [2 Chronicles 26](/bible/bsb/2-chronicles/chapter-26/) |
 | 27 | [Isaiah 1](/bible/bsb/isaiah/chapter-1/), [Isaiah 2](/bible/bsb/isaiah/chapter-2/), [Isaiah 3](/bible/bsb/isaiah/chapter-3/) |
 | 28 | [Isaiah 4](/bible/bsb/isaiah/chapter-4/), [Isaiah 5](/bible/bsb/isaiah/chapter-5/), [Isaiah 6](/bible/bsb/isaiah/chapter-6/) |
 | 29 | [Micah 1](/bible/bsb/micah/chapter-1/), [Micah 2](/bible/bsb/micah/chapter-2/), [Micah 3](/bible/bsb/micah/chapter-3/), [Micah 4](/bible/bsb/micah/chapter-4/) |
@@ -246,7 +246,7 @@ This month's reading covers the prophecies of Isaiah, the fall of the Northern K
 
 | Day | Readings |
 | --- | --- |
-| 1 | [2-Kings 16](/bible/bsb/2-kings/chapter-16/), [2-Chronicles 27](/bible/bsb/2-chronicles/chapter-27/), [2-Chronicles 28](/bible/bsb/2-chronicles/chapter-28/), [Isaiah 7](/bible/bsb/isaiah/chapter-7/) |
+| 1 | [2 Kings 16](/bible/bsb/2-kings/chapter-16/), [2 Chronicles 27](/bible/bsb/2-chronicles/chapter-27/), [2 Chronicles 28](/bible/bsb/2-chronicles/chapter-28/), [Isaiah 7](/bible/bsb/isaiah/chapter-7/) |
 | 2 | [Isaiah 8](/bible/bsb/isaiah/chapter-8/), [Isaiah 9](/bible/bsb/isaiah/chapter-9/), [Isaiah 10](/bible/bsb/isaiah/chapter-10/) |
 | 3 | [Isaiah 11](/bible/bsb/isaiah/chapter-11/), [Isaiah 12](/bible/bsb/isaiah/chapter-12/), [Isaiah 13](/bible/bsb/isaiah/chapter-13/), [Isaiah 14](/bible/bsb/isaiah/chapter-14/) |
 | 4 | [Isaiah 15](/bible/bsb/isaiah/chapter-15/), [Isaiah 16](/bible/bsb/isaiah/chapter-16/), [Isaiah 17](/bible/bsb/isaiah/chapter-17/), [Isaiah 18](/bible/bsb/isaiah/chapter-18/), [Isaiah 19](/bible/bsb/isaiah/chapter-19/) |
@@ -254,8 +254,8 @@ This month's reading covers the prophecies of Isaiah, the fall of the Northern K
 | 6 | [Isaiah 25](/bible/bsb/isaiah/chapter-25/), [Isaiah 26](/bible/bsb/isaiah/chapter-26/), [Isaiah 27](/bible/bsb/isaiah/chapter-27/), [Isaiah 28](/bible/bsb/isaiah/chapter-28/) |
 | 7 | [Isaiah 29](/bible/bsb/isaiah/chapter-29/), [Isaiah 30](/bible/bsb/isaiah/chapter-30/), [Isaiah 31](/bible/bsb/isaiah/chapter-31/), [Isaiah 32](/bible/bsb/isaiah/chapter-32/) |
 | 8 | [Isaiah 33](/bible/bsb/isaiah/chapter-33/), [Isaiah 34](/bible/bsb/isaiah/chapter-34/), [Isaiah 35](/bible/bsb/isaiah/chapter-35/), [Isaiah 36](/bible/bsb/isaiah/chapter-36/) |
-| 9 | [2-Kings 17](/bible/bsb/2-kings/chapter-17/) |
-| 10 | [2-Kings 18](/bible/bsb/2-kings/chapter-18/), [2-Kings 19](/bible/bsb/2-kings/chapter-19/), [2-Chronicles 29](/bible/bsb/2-chronicles/chapter-29/), [2-Chronicles 30](/bible/bsb/2-chronicles/chapter-30/), [2-Chronicles 31](/bible/bsb/2-chronicles/chapter-31/) |
+| 9 | [2 Kings 17](/bible/bsb/2-kings/chapter-17/) |
+| 10 | [2 Kings 18](/bible/bsb/2-kings/chapter-18/), [2 Kings 19](/bible/bsb/2-kings/chapter-19/), [2 Chronicles 29](/bible/bsb/2-chronicles/chapter-29/), [2 Chronicles 30](/bible/bsb/2-chronicles/chapter-30/), [2 Chronicles 31](/bible/bsb/2-chronicles/chapter-31/) |
 | 11 | [Isaiah 37](/bible/bsb/isaiah/chapter-37/), [Isaiah 38](/bible/bsb/isaiah/chapter-38/), [Isaiah 39](/bible/bsb/isaiah/chapter-39/), [Psalms 46](/bible/bsb/psalms/psalm-46/) |
 | 12 | [Isaiah 40](/bible/bsb/isaiah/chapter-40/), [Isaiah 41](/bible/bsb/isaiah/chapter-41/), [Isaiah 42](/bible/bsb/isaiah/chapter-42/) |
 | 13 | [Isaiah 43](/bible/bsb/isaiah/chapter-43/), [Isaiah 44](/bible/bsb/isaiah/chapter-44/), [Isaiah 45](/bible/bsb/isaiah/chapter-45/) |
@@ -265,12 +265,12 @@ This month's reading covers the prophecies of Isaiah, the fall of the Northern K
 | 17 | [Isaiah 56](/bible/bsb/isaiah/chapter-56/), [Isaiah 57](/bible/bsb/isaiah/chapter-57/), [Isaiah 58](/bible/bsb/isaiah/chapter-58/), [Isaiah 59](/bible/bsb/isaiah/chapter-59/) |
 | 18 | [Isaiah 60](/bible/bsb/isaiah/chapter-60/), [Isaiah 61](/bible/bsb/isaiah/chapter-61/), [Isaiah 62](/bible/bsb/isaiah/chapter-62/), [Isaiah 63](/bible/bsb/isaiah/chapter-63/) |
 | 19 | [Isaiah 64](/bible/bsb/isaiah/chapter-64/), [Isaiah 65](/bible/bsb/isaiah/chapter-65/), [Isaiah 66](/bible/bsb/isaiah/chapter-66/) |
-| 20 | [2-Kings 20](/bible/bsb/2-kings/chapter-20/), [2-Kings 21](/bible/bsb/2-kings/chapter-21/), [2-Chronicles 32](/bible/bsb/2-chronicles/chapter-32/), [2-Chronicles 33](/bible/bsb/2-chronicles/chapter-33/) |
+| 20 | [2 Kings 20](/bible/bsb/2-kings/chapter-20/), [2 Kings 21](/bible/bsb/2-kings/chapter-21/), [2 Chronicles 32](/bible/bsb/2-chronicles/chapter-32/), [2 Chronicles 33](/bible/bsb/2-chronicles/chapter-33/) |
 | 21 | [Nahum 1](/bible/bsb/nahum/chapter-1/), [Nahum 2](/bible/bsb/nahum/chapter-2/), [Nahum 3](/bible/bsb/nahum/chapter-3/) |
 | 22 | [Zephaniah 1](/bible/bsb/zephaniah/chapter-1/), [Zephaniah 2](/bible/bsb/zephaniah/chapter-2/), [Zephaniah 3](/bible/bsb/zephaniah/chapter-3/) |
 | 23 | [Habakkuk 1](/bible/bsb/habakkuk/chapter-1/), [Habakkuk 2](/bible/bsb/habakkuk/chapter-2/), [Habakkuk 3](/bible/bsb/habakkuk/chapter-3/) |
-| 24 | [2-Kings 22](/bible/bsb/2-kings/chapter-22/), [2-Chronicles 34](/bible/bsb/2-chronicles/chapter-34/) |
-| 25 | [2-Kings 23](/bible/bsb/2-kings/chapter-23/), [2-Chronicles 35](/bible/bsb/2-chronicles/chapter-35/) |
+| 24 | [2 Kings 22](/bible/bsb/2-kings/chapter-22/), [2 Chronicles 34](/bible/bsb/2-chronicles/chapter-34/) |
+| 25 | [2 Kings 23](/bible/bsb/2-kings/chapter-23/), [2 Chronicles 35](/bible/bsb/2-chronicles/chapter-35/) |
 | 26 | [Jeremiah 1](/bible/bsb/jeremiah/chapter-1/), [Jeremiah 2](/bible/bsb/jeremiah/chapter-2/), [Jeremiah 3](/bible/bsb/jeremiah/chapter-3/) |
 | 27 | [Jeremiah 4](/bible/bsb/jeremiah/chapter-4/), [Jeremiah 5](/bible/bsb/jeremiah/chapter-5/), [Jeremiah 6](/bible/bsb/jeremiah/chapter-6/) |
 | 28 | [Jeremiah 7](/bible/bsb/jeremiah/chapter-7/), [Jeremiah 8](/bible/bsb/jeremiah/chapter-8/), [Jeremiah 9](/bible/bsb/jeremiah/chapter-9/) |
@@ -284,7 +284,7 @@ Reading continues through the judgments and warnings of Jeremiah, the grief of L
 
 | Day | Readings |
 | --- | --- |
-| 1 | [2-Kings 24](/bible/bsb/2-kings/chapter-24/), [2-Chronicles 36:1-8](/bible/bsb/2-chronicles/chapter-36/), [Jeremiah 22](/bible/bsb/jeremiah/chapter-22/) |
+| 1 | [2 Kings 24](/bible/bsb/2-kings/chapter-24/), [2 Chronicles 36:1-12](/bible/bsb/2-chronicles/chapter-36/) |
 | 2 | [Jeremiah 25](/bible/bsb/jeremiah/chapter-25/), [Jeremiah 26](/bible/bsb/jeremiah/chapter-26/) |
 | 3 | [Jeremiah 35](/bible/bsb/jeremiah/chapter-35/), [Jeremiah 36](/bible/bsb/jeremiah/chapter-36/) |
 | 4 | [Jeremiah 45](/bible/bsb/jeremiah/chapter-45/), [Jeremiah 46](/bible/bsb/jeremiah/chapter-46/), [Jeremiah 47](/bible/bsb/jeremiah/chapter-47/), [Jeremiah 48](/bible/bsb/jeremiah/chapter-48/) |
@@ -294,9 +294,9 @@ Reading continues through the judgments and warnings of Jeremiah, the grief of L
 | 8 | [Jeremiah 27](/bible/bsb/jeremiah/chapter-27/), [Jeremiah 28](/bible/bsb/jeremiah/chapter-28/), [Jeremiah 29](/bible/bsb/jeremiah/chapter-29/) |
 | 9 | [Jeremiah 30](/bible/bsb/jeremiah/chapter-30/), [Jeremiah 31](/bible/bsb/jeremiah/chapter-31/) |
 | 10 | [Jeremiah 32](/bible/bsb/jeremiah/chapter-32/), [Jeremiah 33](/bible/bsb/jeremiah/chapter-33/) |
-| 11 | [Jeremiah 34](/bible/bsb/jeremiah/chapter-34/), [2-Kings 25:1-2](/bible/bsb/2-kings/chapter-25/), [2-Chronicles 36:13-16](/bible/bsb/2-chronicles/chapter-36/) |
+| 11 | [Jeremiah 34](/bible/bsb/jeremiah/chapter-34/), [2 Kings 25:1-2](/bible/bsb/2-kings/chapter-25/), [2 Chronicles 36:13-16](/bible/bsb/2-chronicles/chapter-36/) |
 | 12 | [Jeremiah 37](/bible/bsb/jeremiah/chapter-37/), [Jeremiah 38](/bible/bsb/jeremiah/chapter-38/) |
-| 13 | [Jeremiah 39](/bible/bsb/jeremiah/chapter-39/), [2-Kings 25:3-21](/bible/bsb/2-kings/chapter-25/), [2-Chronicles 36:17-21](/bible/bsb/2-chronicles/chapter-36/) |
+| 13 | [Jeremiah 39](/bible/bsb/jeremiah/chapter-39/), [2 Kings 25:3-21](/bible/bsb/2-kings/chapter-25/), [2 Chronicles 36:17-21](/bible/bsb/2-chronicles/chapter-36/), [Jeremiah 52](/bible/bsb/jeremiah/chapter-52/) |
 | 14 | [Jeremiah 40](/bible/bsb/jeremiah/chapter-40/), [Jeremiah 41](/bible/bsb/jeremiah/chapter-41/), [Jeremiah 42](/bible/bsb/jeremiah/chapter-42/) |
 | 15 | [Jeremiah 43](/bible/bsb/jeremiah/chapter-43/), [Jeremiah 44](/bible/bsb/jeremiah/chapter-44/) |
 | 16 | [Lamentations 1](/bible/bsb/lamentations/chapter-1/), [Lamentations 2](/bible/bsb/lamentations/chapter-2/) |
@@ -332,7 +332,7 @@ This month concludes the Old Testament, focusing on the return from exile in Ezr
 | 8 | [Ezekiel 40](/bible/bsb/ezekiel/chapter-40/), [Ezekiel 41](/bible/bsb/ezekiel/chapter-41/), [Ezekiel 42](/bible/bsb/ezekiel/chapter-42/) |
 | 9 | [Ezekiel 43](/bible/bsb/ezekiel/chapter-43/), [Ezekiel 44](/bible/bsb/ezekiel/chapter-44/), [Ezekiel 45](/bible/bsb/ezekiel/chapter-45/) |
 | 10 | [Ezekiel 46](/bible/bsb/ezekiel/chapter-46/), [Ezekiel 47](/bible/bsb/ezekiel/chapter-47/), [Ezekiel 48](/bible/bsb/ezekiel/chapter-48/) |
-| 11 | [2-Chronicles 36:22-23](/bible/bsb/2-chronicles/chapter-36/), [Ezra 1](/bible/bsb/ezra/chapter-1/), [Ezra 2](/bible/bsb/ezra/chapter-2/) |
+| 11 | [2 Chronicles 36:22-23](/bible/bsb/2-chronicles/chapter-36/), [Ezra 1](/bible/bsb/ezra/chapter-1/), [Ezra 2](/bible/bsb/ezra/chapter-2/) |
 | 12 | [Ezra 3](/bible/bsb/ezra/chapter-3/), [Ezra 4](/bible/bsb/ezra/chapter-4/) |
 | 13 | [Haggai 1](/bible/bsb/haggai/chapter-1/), [Haggai 2](/bible/bsb/haggai/chapter-2/) |
 | 14 | [Zechariah 1](/bible/bsb/zechariah/chapter-1/), [Zechariah 2](/bible/bsb/zechariah/chapter-2/), [Zechariah 3](/bible/bsb/zechariah/chapter-3/), [Zechariah 4](/bible/bsb/zechariah/chapter-4/) |
@@ -359,109 +359,109 @@ This month focuses on the poetic and prayerful wisdom of the Psalms and introduc
 
 | Day | Readings |
 | --- | --- |
-| 1 | [Psalms 1](/bible/bsb/psalms/psalm-1/), [Psalms 2](/bible/bsb/psalms/psalm-2/), [Psalms 3](/bible/bsb/psalms/psalm-3/), [Psalms 4](/bible/bsb/psalms/psalm-4/), [Psalms 5](/bible/bsb/psalms/psalm-5/), [Psalms 6](/bible/bsb/psalms/psalm-6/), [Psalms 7](/bible/bsb/psalms/psalm-7/), [Psalms 8](/bible/bsb/psalms/psalm-8/), [Psalms 9](/bible/bsb/psalms/psalm-9/) |
-| 2 | [Psalms 10](/bible/bsb/psalms/psalm-10/), [Psalms 11](/bible/bsb/psalms/psalm-11/), [Psalms 12](/bible/bsb/psalms/psalm-12/), [Psalms 13](/bible/bsb/psalms/psalm-13/), [Psalms 14](/bible/bsb/psalms/psalm-14/), [Psalms 15](/bible/bsb/psalms/psalm-15/), [Psalms 16](/bible/bsb/psalms/psalm-16/), [Psalms 17](/bible/bsb/psalms/psalm-17/) |
-| 3 | [Psalms 19](/bible/bsb/psalms/psalm-19/), [Psalms 20](/bible/bsb/psalms/psalm-20/), [Psalms 21](/bible/bsb/psalms/psalm-21/), [Psalms 22](/bible/bsb/psalms/psalm-22/), [Psalms 23](/bible/bsb/psalms/psalm-23/), [Psalms 24](/bible/bsb/psalms/psalm-24/) |
-| 4 | [Psalms 25](/bible/bsb/psalms/psalm-25/), [Psalms 26](/bible/bsb/psalms/psalm-26/), [Psalms 27](/bible/bsb/psalms/psalm-27/), [Psalms 28](/bible/bsb/psalms/psalm-28/), [Psalms 29](/bible/bsb/psalms/psalm-29/), [Psalms 30](/bible/bsb/psalms/psalm-30/), [Psalms 31](/bible/bsb/psalms/psalm-31/) |
-| 5 | [Psalms 32](/bible/bsb/psalms/psalm-32/), [Psalms 33](/bible/bsb/psalms/psalm-33/), [Psalms 34](/bible/bsb/psalms/psalm-34/), [Psalms 35](/bible/bsb/psalms/psalm-35/), [Psalms 36](/bible/bsb/psalms/psalm-36/), [Psalms 37](/bible/bsb/psalms/psalm-37/) |
-| 6 | [Psalms 38](/bible/bsb/psalms/psalm-38/), [Psalms 39](/bible/bsb/psalms/psalm-39/), [Psalms 40](/bible/bsb/psalms/psalm-40/), [Psalms 41](/bible/bsb/psalms/psalm-41/), [Psalms 42](/bible/bsb/psalms/psalm-42/), [Psalms 43](/bible/bsb/psalms/psalm-43/), [Psalms 44](/bible/bsb/psalms/psalm-44/) |
-| 7 | [Psalms 45](/bible/bsb/psalms/psalm-45/), [Psalms 46](/bible/bsb/psalms/psalm-46/), [Psalms 47](/bible/bsb/psalms/psalm-47/), [Psalms 48](/bible/bsb/psalms/psalm-48/), [Psalms 49](/bible/bsb/psalms/psalm-49/), [Psalms 50](/bible/bsb/psalms/psalm-50/) |
-| 8 | [Psalms 53](/bible/bsb/psalms/psalm-53/), [Psalms 54](/bible/bsb/psalms/psalm-54/), [Psalms 55](/bible/bsb/psalms/psalm-55/), [Psalms 56](/bible/bsb/psalms/psalm-56/), [Psalms 57](/bible/bsb/psalms/psalm-57/), [Psalms 58](/bible/bsb/psalms/psalm-58/), [Psalms 59](/bible/bsb/psalms/psalm-59/), [Psalms 60](/bible/bsb/psalms/psalm-60/) |
-| 9 | [Psalms 61](/bible/bsb/psalms/psalm-61/), [Psalms 62](/bible/bsb/psalms/psalm-62/), [Psalms 63](/bible/bsb/psalms/psalm-63/), [Psalms 64](/bible/bsb/psalms/psalm-64/), [Psalms 65](/bible/bsb/psalms/psalm-65/), [Psalms 66](/bible/bsb/psalms/psalm-66/), [Psalms 67](/bible/bsb/psalms/psalm-67/), [Psalms 68](/bible/bsb/psalms/psalm-68/) |
-| 10 | [Psalms 69](/bible/bsb/psalms/psalm-69/), [Psalms 70](/bible/bsb/psalms/psalm-70/), [Psalms 71](/bible/bsb/psalms/psalm-71/), [Psalms 72](/bible/bsb/psalms/psalm-72/) |
-| 11 | [Psalms 73](/bible/bsb/psalms/psalm-73/), [Psalms 74](/bible/bsb/psalms/psalm-74/), [Psalms 75](/bible/bsb/psalms/psalm-75/), [Psalms 76](/bible/bsb/psalms/psalm-76/), [Psalms 77](/bible/bsb/psalms/psalm-77/) |
-| 12 | [Psalms 78](/bible/bsb/psalms/psalm-78/), [Psalms 79](/bible/bsb/psalms/psalm-79/), [Psalms 80](/bible/bsb/psalms/psalm-80/), [Psalms 81](/bible/bsb/psalms/psalm-81/), [Psalms 82](/bible/bsb/psalms/psalm-82/), [Psalms 83](/bible/bsb/psalms/psalm-83/) |
-| 13 | [Psalms 84](/bible/bsb/psalms/psalm-84/), [Psalms 85](/bible/bsb/psalms/psalm-85/), [Psalms 86](/bible/bsb/psalms/psalm-86/), [Psalms 87](/bible/bsb/psalms/psalm-87/), [Psalms 88](/bible/bsb/psalms/psalm-88/), [Psalms 89](/bible/bsb/psalms/psalm-89/) |
-| 14 | [Psalms 90](/bible/bsb/psalms/psalm-90/), [Psalms 91](/bible/bsb/psalms/psalm-91/), [Psalms 92](/bible/bsb/psalms/psalm-92/), [Psalms 93](/bible/bsb/psalms/psalm-93/), [Psalms 94](/bible/bsb/psalms/psalm-94/), [Psalms 95](/bible/bsb/psalms/psalm-95/), [Psalms 96](/bible/bsb/psalms/psalm-96/), [Psalms 97](/bible/bsb/psalms/psalm-97/), [Psalms 98](/bible/bsb/psalms/psalm-98/), [Psalms 99](/bible/bsb/psalms/psalm-99/) |
-| 15 | [Psalms 100](/bible/bsb/psalms/psalm-100/), [Psalms 101](/bible/bsb/psalms/psalm-101/), [Psalms 102](/bible/bsb/psalms/psalm-102/), [Psalms 103](/bible/bsb/psalms/psalm-103/), [Psalms 104](/bible/bsb/psalms/psalm-104/), [Psalms 105](/bible/bsb/psalms/psalm-105/), [Psalms 106](/bible/bsb/psalms/psalm-106/) |
-| 16 | [Psalms 107](/bible/bsb/psalms/psalm-107/), [Psalms 108](/bible/bsb/psalms/psalm-108/), [Psalms 109](/bible/bsb/psalms/psalm-109/), [Psalms 110](/bible/bsb/psalms/psalm-110/), [Psalms 111](/bible/bsb/psalms/psalm-111/), [Psalms 112](/bible/bsb/psalms/psalm-112/) |
-| 17 | [Psalms 113](/bible/bsb/psalms/psalm-113/), [Psalms 114](/bible/bsb/psalms/psalm-114/), [Psalms 115](/bible/bsb/psalms/psalm-115/), [Psalms 116](/bible/bsb/psalms/psalm-116/), [Psalms 117](/bible/bsb/psalms/psalm-117/), [Psalms 118](/bible/bsb/psalms/psalm-118/) |
-| 18 | [Psalms 119:1-88](/bible/bsb/psalms/psalm-119/) |
-| 19 | [Psalms 119:89-176](/bible/bsb/psalms/psalm-119/) |
-| 20 | [Psalms 120](/bible/bsb/psalms/psalm-120/), [Psalms 121](/bible/bsb/psalms/psalm-121/), [Psalms 122](/bible/bsb/psalms/psalm-122/), [Psalms 123](/bible/bsb/psalms/psalm-123/), [Psalms 124](/bible/bsb/psalms/psalm-124/), [Psalms 125](/bible/bsb/psalms/psalm-125/), [Psalms 126](/bible/bsb/psalms/psalm-126/), [Psalms 127](/bible/bsb/psalms/psalm-127/), [Psalms 128](/bible/bsb/psalms/psalm-128/), [Psalms 129](/bible/bsb/psalms/psalm-129/), [Psalms 130](/bible/bsb/psalms/psalm-130/), [Psalms 131](/bible/bsb/psalms/psalm-131/), [Psalms 132](/bible/bsb/psalms/psalm-132/), [Psalms 133](/bible/bsb/psalms/psalm-133/), [Psalms 134](/bible/bsb/psalms/psalm-134/) |
-| 21 | [Psalms 135](/bible/bsb/psalms/psalm-135/), [Psalms 136](/bible/bsb/psalms/psalm-136/), [Psalms 137](/bible/bsb/psalms/psalm-137/), [Psalms 138](/bible/bsb/psalms/psalm-138/), [Psalms 139](/bible/bsb/psalms/psalm-139/), [Psalms 140](/bible/bsb/psalms/psalm-140/), [Psalms 141](/bible/bsb/psalms/psalm-141/), [Psalms 142](/bible/bsb/psalms/psalm-142/) |
-| 22 | [Psalms 143](/bible/bsb/psalms/psalm-143/), [Psalms 144](/bible/bsb/psalms/psalm-144/), [Psalms 145](/bible/bsb/psalms/psalm-145/), [Psalms 146](/bible/bsb/psalms/psalm-146/), [Psalms 147](/bible/bsb/psalms/psalm-147/), [Psalms 148](/bible/bsb/psalms/psalm-148/), [Psalms 149](/bible/bsb/psalms/psalm-149/), [Psalms 150](/bible/bsb/psalms/psalm-150/) |
-| 23 | [Luke 1](/bible/bsb/luke/chapter-1/) |
-| 24 | [Matthew 1](/bible/bsb/matthew/chapter-1/), [Luke 2:1-38](/bible/bsb/luke/chapter-2/) |
-| 25 | [Matthew 2](/bible/bsb/matthew/chapter-2/), [Luke 2:39-52](/bible/bsb/luke/chapter-2/) |
-| 26 | [Matthew 3](/bible/bsb/matthew/chapter-3/), [Mark 1:1-11](/bible/bsb/mark/chapter-1/), [Luke 3](/bible/bsb/luke/chapter-3/) |
-| 27 | [Matthew 4:1-11](/bible/bsb/matthew/chapter-4/), [Mark 1:12-13](/bible/bsb/mark/chapter-1/), [Luke 4:1-13](/bible/bsb/luke/chapter-4/) |
-| 28 | [John 1](/bible/bsb/john/chapter-1/) |
-| 29 | [John 2](/bible/bsb/john/chapter-2/), [John 3](/bible/bsb/john/chapter-3/) |
-| 30 | [John 4](/bible/bsb/john/chapter-4/) |
-| 31 | [Matthew 4:12-25](/bible/bsb/matthew/chapter-4/), [Mark 1:14-45](/bible/bsb/mark/chapter-1/), [Luke 4:14-44](/bible/bsb/luke/chapter-4/) |
+| 1 | [Psalms 1](/bible/bsb/psalms/psalm-1/), [Psalms 2](/bible/bsb/psalms/psalm-2/), [Psalms 4](/bible/bsb/psalms/psalm-4/), [Psalms 5](/bible/bsb/psalms/psalm-5/), [Psalms 6](/bible/bsb/psalms/psalm-6/), [Psalms 7](/bible/bsb/psalms/psalm-7/), [Psalms 8](/bible/bsb/psalms/psalm-8/), [Psalms 9](/bible/bsb/psalms/psalm-9/), [Psalms 10](/bible/bsb/psalms/psalm-10/), [Psalms 11](/bible/bsb/psalms/psalm-11/), [Psalms 12](/bible/bsb/psalms/psalm-12/) |
+| 2 | [Psalms 13](/bible/bsb/psalms/psalm-13/), [Psalms 14](/bible/bsb/psalms/psalm-14/), [Psalms 15](/bible/bsb/psalms/psalm-15/), [Psalms 16](/bible/bsb/psalms/psalm-16/), [Psalms 17](/bible/bsb/psalms/psalm-17/), [Psalms 19](/bible/bsb/psalms/psalm-19/), [Psalms 21](/bible/bsb/psalms/psalm-21/), [Psalms 22](/bible/bsb/psalms/psalm-22/), [Psalms 23](/bible/bsb/psalms/psalm-23/), [Psalms 24](/bible/bsb/psalms/psalm-24/), [Psalms 25](/bible/bsb/psalms/psalm-25/) |
+| 3 | [Psalms 26](/bible/bsb/psalms/psalm-26/), [Psalms 27](/bible/bsb/psalms/psalm-27/), [Psalms 28](/bible/bsb/psalms/psalm-28/), [Psalms 29](/bible/bsb/psalms/psalm-29/), [Psalms 30](/bible/bsb/psalms/psalm-30/), [Psalms 31](/bible/bsb/psalms/psalm-31/), [Psalms 32](/bible/bsb/psalms/psalm-32/), [Psalms 33](/bible/bsb/psalms/psalm-33/), [Psalms 35](/bible/bsb/psalms/psalm-35/), [Psalms 36](/bible/bsb/psalms/psalm-36/), [Psalms 37](/bible/bsb/psalms/psalm-37/) |
+| 4 | [Psalms 38](/bible/bsb/psalms/psalm-38/), [Psalms 39](/bible/bsb/psalms/psalm-39/), [Psalms 40](/bible/bsb/psalms/psalm-40/), [Psalms 41](/bible/bsb/psalms/psalm-41/), [Psalms 42](/bible/bsb/psalms/psalm-42/), [Psalms 43](/bible/bsb/psalms/psalm-43/), [Psalms 44](/bible/bsb/psalms/psalm-44/), [Psalms 45](/bible/bsb/psalms/psalm-45/), [Psalms 47](/bible/bsb/psalms/psalm-47/), [Psalms 48](/bible/bsb/psalms/psalm-48/), [Psalms 49](/bible/bsb/psalms/psalm-49/) |
+| 5 | [Psalms 50](/bible/bsb/psalms/psalm-50/), [Psalms 53](/bible/bsb/psalms/psalm-53/), [Psalms 54](/bible/bsb/psalms/psalm-54/), [Psalms 55](/bible/bsb/psalms/psalm-55/), [Psalms 56](/bible/bsb/psalms/psalm-56/), [Psalms 58](/bible/bsb/psalms/psalm-58/), [Psalms 60](/bible/bsb/psalms/psalm-60/), [Psalms 61](/bible/bsb/psalms/psalm-61/), [Psalms 62](/bible/bsb/psalms/psalm-62/), [Psalms 64](/bible/bsb/psalms/psalm-64/), [Psalms 65](/bible/bsb/psalms/psalm-65/) |
+| 6 | [Psalms 66](/bible/bsb/psalms/psalm-66/), [Psalms 67](/bible/bsb/psalms/psalm-67/), [Psalms 68](/bible/bsb/psalms/psalm-68/), [Psalms 69](/bible/bsb/psalms/psalm-69/), [Psalms 70](/bible/bsb/psalms/psalm-70/), [Psalms 71](/bible/bsb/psalms/psalm-71/), [Psalms 73](/bible/bsb/psalms/psalm-73/), [Psalms 74](/bible/bsb/psalms/psalm-74/), [Psalms 75](/bible/bsb/psalms/psalm-75/), [Psalms 76](/bible/bsb/psalms/psalm-76/) |
+| 7 | [Psalms 77](/bible/bsb/psalms/psalm-77/), [Psalms 78](/bible/bsb/psalms/psalm-78/), [Psalms 79](/bible/bsb/psalms/psalm-79/), [Psalms 80](/bible/bsb/psalms/psalm-80/), [Psalms 81](/bible/bsb/psalms/psalm-81/), [Psalms 82](/bible/bsb/psalms/psalm-82/), [Psalms 83](/bible/bsb/psalms/psalm-83/), [Psalms 84](/bible/bsb/psalms/psalm-84/), [Psalms 85](/bible/bsb/psalms/psalm-85/), [Psalms 86](/bible/bsb/psalms/psalm-86/) |
+| 8 | [Psalms 87](/bible/bsb/psalms/psalm-87/), [Psalms 88](/bible/bsb/psalms/psalm-88/), [Psalms 90](/bible/bsb/psalms/psalm-90/), [Psalms 91](/bible/bsb/psalms/psalm-91/), [Psalms 92](/bible/bsb/psalms/psalm-92/), [Psalms 93](/bible/bsb/psalms/psalm-93/), [Psalms 94](/bible/bsb/psalms/psalm-94/), [Psalms 95](/bible/bsb/psalms/psalm-95/), [Psalms 97](/bible/bsb/psalms/psalm-97/), [Psalms 98](/bible/bsb/psalms/psalm-98/) |
+| 9 | [Psalms 99](/bible/bsb/psalms/psalm-99/), [Psalms 100](/bible/bsb/psalms/psalm-100/), [Psalms 101](/bible/bsb/psalms/psalm-101/), [Psalms 102](/bible/bsb/psalms/psalm-102/), [Psalms 103](/bible/bsb/psalms/psalm-103/), [Psalms 104](/bible/bsb/psalms/psalm-104/), [Psalms 105](/bible/bsb/psalms/psalm-105/), [Psalms 106](/bible/bsb/psalms/psalm-106/), [Psalms 107](/bible/bsb/psalms/psalm-107/), [Psalms 108](/bible/bsb/psalms/psalm-108/) |
+| 10 | [Psalms 109](/bible/bsb/psalms/psalm-109/), [Psalms 110](/bible/bsb/psalms/psalm-110/), [Psalms 111](/bible/bsb/psalms/psalm-111/), [Psalms 112](/bible/bsb/psalms/psalm-112/), [Psalms 113](/bible/bsb/psalms/psalm-113/), [Psalms 114](/bible/bsb/psalms/psalm-114/), [Psalms 115](/bible/bsb/psalms/psalm-115/), [Psalms 116](/bible/bsb/psalms/psalm-116/), [Psalms 117](/bible/bsb/psalms/psalm-117/), [Psalms 118](/bible/bsb/psalms/psalm-118/) |
+| 11 | [Psalms 119:1-88](/bible/bsb/psalms/psalm-119/) |
+| 12 | [Psalms 119:89-176](/bible/bsb/psalms/psalm-119/) |
+| 13 | [Psalms 120](/bible/bsb/psalms/psalm-120/), [Psalms 121](/bible/bsb/psalms/psalm-121/), [Psalms 122](/bible/bsb/psalms/psalm-122/), [Psalms 123](/bible/bsb/psalms/psalm-123/), [Psalms 124](/bible/bsb/psalms/psalm-124/), [Psalms 125](/bible/bsb/psalms/psalm-125/), [Psalms 126](/bible/bsb/psalms/psalm-126/), [Psalms 127](/bible/bsb/psalms/psalm-127/), [Psalms 128](/bible/bsb/psalms/psalm-128/), [Psalms 129](/bible/bsb/psalms/psalm-129/), [Psalms 130](/bible/bsb/psalms/psalm-130/), [Psalms 131](/bible/bsb/psalms/psalm-131/), [Psalms 132](/bible/bsb/psalms/psalm-132/), [Psalms 133](/bible/bsb/psalms/psalm-133/), [Psalms 134](/bible/bsb/psalms/psalm-134/) |
+| 14 | [Psalms 135](/bible/bsb/psalms/psalm-135/), [Psalms 136](/bible/bsb/psalms/psalm-136/), [Psalms 138](/bible/bsb/psalms/psalm-138/), [Psalms 139](/bible/bsb/psalms/psalm-139/), [Psalms 140](/bible/bsb/psalms/psalm-140/), [Psalms 141](/bible/bsb/psalms/psalm-141/), [Psalms 143](/bible/bsb/psalms/psalm-143/), [Psalms 144](/bible/bsb/psalms/psalm-144/), [Psalms 145](/bible/bsb/psalms/psalm-145/), [Psalms 146](/bible/bsb/psalms/psalm-146/), [Psalms 147](/bible/bsb/psalms/psalm-147/), [Psalms 148](/bible/bsb/psalms/psalm-148/), [Psalms 149](/bible/bsb/psalms/psalm-149/), [Psalms 150](/bible/bsb/psalms/psalm-150/) |
+| 15 | [Luke 1](/bible/bsb/luke/chapter-1/), [Matthew 1](/bible/bsb/matthew/chapter-1/), [Luke 2:1-38](/bible/bsb/luke/chapter-2/) |
+| 16 | [Matthew 2](/bible/bsb/matthew/chapter-2/), [Luke 2:39-52](/bible/bsb/luke/chapter-2/), [Matthew 3](/bible/bsb/matthew/chapter-3/), [Mark 1:1-11](/bible/bsb/mark/chapter-1/), [Luke 3](/bible/bsb/luke/chapter-3/) |
+| 17 | [Matthew 4:1-11](/bible/bsb/matthew/chapter-4/), [Mark 1:12-13](/bible/bsb/mark/chapter-1/), [Luke 4:1-13](/bible/bsb/luke/chapter-4/), [John 1](/bible/bsb/john/chapter-1/) |
+| 18 | [John 2](/bible/bsb/john/chapter-2/), [John 3](/bible/bsb/john/chapter-3/), [John 4](/bible/bsb/john/chapter-4/) |
+| 19 | [Matthew 4:12-25](/bible/bsb/matthew/chapter-4/), [Mark 1:14-45](/bible/bsb/mark/chapter-1/), [Luke 4:14-44](/bible/bsb/luke/chapter-4/), [Luke 5:1-16](/bible/bsb/luke/chapter-5/) |
+| 20 | [Matthew 5](/bible/bsb/matthew/chapter-5/), [Matthew 6](/bible/bsb/matthew/chapter-6/), [Matthew 7](/bible/bsb/matthew/chapter-7/) |
+| 21 | [Matthew 8:1-13](/bible/bsb/matthew/chapter-8/), [Luke 6](/bible/bsb/luke/chapter-6/), [Luke 7:1-10](/bible/bsb/luke/chapter-7/) |
+| 22 | [Matthew 8:14-34](/bible/bsb/matthew/chapter-8/), [Mark 4:35-41](/bible/bsb/mark/chapter-4/), [Mark 5](/bible/bsb/mark/chapter-5/), [Luke 8:22-56](/bible/bsb/luke/chapter-8/) |
+| 23 | [Matthew 9:1-34](/bible/bsb/matthew/chapter-9/), [Mark 2](/bible/bsb/mark/chapter-2/), [Luke 5:17-39](/bible/bsb/luke/chapter-5/) |
+| 24 | [Matthew 9:35-38](/bible/bsb/matthew/chapter-9/), [Matthew 10](/bible/bsb/matthew/chapter-10/), [Mark 6:1-13](/bible/bsb/mark/chapter-6/), [Luke 9:1-6](/bible/bsb/luke/chapter-9/) |
+| 25 | [Matthew 11](/bible/bsb/matthew/chapter-11/), [Matthew 12:1-21](/bible/bsb/matthew/chapter-12/), [Luke 7:11-50](/bible/bsb/luke/chapter-7/) |
+| 26 | [Matthew 12:22-50](/bible/bsb/matthew/chapter-12/), [Mark 3](/bible/bsb/mark/chapter-3/), [Luke 8:19-21](/bible/bsb/luke/chapter-8/) |
+| 27 | [Matthew 13:1-52](/bible/bsb/matthew/chapter-13/), [Mark 4:1-34](/bible/bsb/mark/chapter-4/), [Luke 8:1-18](/bible/bsb/luke/chapter-8/) |
+| 28 | [Matthew 13:53-58](/bible/bsb/matthew/chapter-13/), [Matthew 14](/bible/bsb/matthew/chapter-14/), [Mark 6:14-56](/bible/bsb/mark/chapter-6/), [Luke 9:7-17](/bible/bsb/luke/chapter-9/) |
+| 29 | [John 5](/bible/bsb/john/chapter-5/), [John 6](/bible/bsb/john/chapter-6/) |
+| 30 | [Matthew 15](/bible/bsb/matthew/chapter-15/), [Matthew 16:1-12](/bible/bsb/matthew/chapter-16/), [Mark 7](/bible/bsb/mark/chapter-7/), [Mark 8:1-26](/bible/bsb/mark/chapter-8/) |
+| 31 | [Matthew 16:13-28](/bible/bsb/matthew/chapter-16/), [Matthew 17:1-13](/bible/bsb/matthew/chapter-17/), [Mark 8:27-38](/bible/bsb/mark/chapter-8/), [Mark 9:1-13](/bible/bsb/mark/chapter-9/), [Luke 9:18-36](/bible/bsb/luke/chapter-9/) |
 
 ## November
 
-Reading continues with the teachings, miracles, and parables of Jesus as recorded in Matthew, Mark, Luke, and John.
+Reading continues with the ministry, passion, and resurrection of Jesus in the Gospels, then moves into the birth of the early church in Acts alongside James, Galatians, and 1–2 Thessalonians.
 
 | Day | Readings |
 | --- | --- |
-| 1 | [Matthew 5](/bible/bsb/matthew/chapter-5/), [Matthew 6](/bible/bsb/matthew/chapter-6/) |
-| 2 | [Matthew 7](/bible/bsb/matthew/chapter-7/), [Matthew 8:1-13](/bible/bsb/matthew/chapter-8/), [Luke 6:17-49](/bible/bsb/luke/chapter-6/), [Luke 7:1-10](/bible/bsb/luke/chapter-7/) |
-| 3 | [Matthew 8:14-34](/bible/bsb/matthew/chapter-8/), [Mark 4:35-41](/bible/bsb/mark/chapter-4/), [Mark 5:1-20](/bible/bsb/mark/chapter-5/), [Luke 8:22-39](/bible/bsb/luke/chapter-8/) |
-| 4 | [Matthew 9:1-34](/bible/bsb/matthew/chapter-9/), [Mark 2:1-22](/bible/bsb/mark/chapter-2/), [Luke 5:17-39](/bible/bsb/luke/chapter-5/) |
-| 5 | [Matthew 9:35-38](/bible/bsb/matthew/chapter-9/), [Matthew 10:1-42](/bible/bsb/matthew/chapter-10/), [Mark 6:6-13](/bible/bsb/mark/chapter-6/), [Luke 9:1-6](/bible/bsb/luke/chapter-9/) |
-| 6 | [Matthew 11](/bible/bsb/matthew/chapter-11/), [Matthew 12:1-21](/bible/bsb/matthew/chapter-12/), [Luke 7:11-35](/bible/bsb/luke/chapter-7/) |
-| 7 | [Matthew 12:22-50](/bible/bsb/matthew/chapter-12/), [Mark 3:20-35](/bible/bsb/mark/chapter-3/), [Luke 8:19-21](/bible/bsb/luke/chapter-8/) |
-| 8 | [Matthew 13:1-52](/bible/bsb/matthew/chapter-13/), [Mark 4:1-34](/bible/bsb/mark/chapter-4/), [Luke 8:4-18](/bible/bsb/luke/chapter-8/) |
-| 9 | [Matthew 13:53-58](/bible/bsb/matthew/chapter-13/), [Matthew 14:1-36](/bible/bsb/matthew/chapter-14/), [Mark 6:14-56](/bible/bsb/mark/chapter-6/), [Luke 9:7-17](/bible/bsb/luke/chapter-9/) |
-| 10 | [John 5](/bible/bsb/john/chapter-5/), [John 6](/bible/bsb/john/chapter-6/) |
-| 11 | [Matthew 15](/bible/bsb/matthew/chapter-15/), [Matthew 16:1-12](/bible/bsb/matthew/chapter-16/), [Mark 7:1-37](/bible/bsb/mark/chapter-7/), [Mark 8:1-26](/bible/bsb/mark/chapter-8/) |
-| 12 | [Matthew 16:13-28](/bible/bsb/matthew/chapter-16/), [Matthew 17:1-13](/bible/bsb/matthew/chapter-17/), [Mark 8:27-38](/bible/bsb/mark/chapter-8/), [Mark 9:1-13](/bible/bsb/mark/chapter-9/), [Luke 9:18-36](/bible/bsb/luke/chapter-9/) |
-| 13 | [Matthew 17:14-27](/bible/bsb/matthew/chapter-17/), [Matthew 18:1-35](/bible/bsb/matthew/chapter-18/), [Mark 9:14-50](/bible/bsb/mark/chapter-9/), [Luke 9:37-50](/bible/bsb/luke/chapter-9/) |
-| 14 | [John 7](/bible/bsb/john/chapter-7/), [John 8](/bible/bsb/john/chapter-8/) |
-| 15 | [John 9](/bible/bsb/john/chapter-9/), [John 10](/bible/bsb/john/chapter-10/) |
-| 16 | [Luke 10](/bible/bsb/luke/chapter-10/), [Luke 11](/bible/bsb/luke/chapter-11/) |
-| 17 | [Luke 12](/bible/bsb/luke/chapter-12/), [Luke 13](/bible/bsb/luke/chapter-13/) |
-| 18 | [Luke 14](/bible/bsb/luke/chapter-14/), [Luke 15](/bible/bsb/luke/chapter-15/) |
-| 19 | [Luke 16](/bible/bsb/luke/chapter-16/), [Luke 17](/bible/bsb/luke/chapter-17/) |
-| 20 | [John 11](/bible/bsb/john/chapter-11/) |
-| 21 | [Luke 18:1-43](/bible/bsb/luke/chapter-18/), [Luke 19:1-27](/bible/bsb/luke/chapter-19/) |
-| 22 | [Matthew 19](/bible/bsb/matthew/chapter-19/), [Matthew 20:1-16](/bible/bsb/matthew/chapter-20/), [Mark 10:1-31](/bible/bsb/mark/chapter-10/), [Luke 18:15-30](/bible/bsb/luke/chapter-18/) |
-| 23 | [Matthew 20:17-34](/bible/bsb/matthew/chapter-20/), [Matthew 21:1-11](/bible/bsb/matthew/chapter-21/), [Mark 10:32-52](/bible/bsb/mark/chapter-10/), [Mark 11:1-11](/bible/bsb/mark/chapter-11/), [Luke 19:28-44](/bible/bsb/luke/chapter-19/), [John 12:12-19](/bible/bsb/john/chapter-12/) |
-| 24 | [Matthew 21:12-46](/bible/bsb/matthew/chapter-21/), [Matthew 22:1-14](/bible/bsb/matthew/chapter-22/), [Mark 11:12-33](/bible/bsb/mark/chapter-11/), [Mark 12:1-12](/bible/bsb/mark/chapter-12/), [Luke 19:45-48](/bible/bsb/luke/chapter-19/), [Luke 20:1-18](/bible/bsb/luke/chapter-20/) |
-| 25 | [Matthew 22:15-46](/bible/bsb/matthew/chapter-22/), [Mark 12:13-37](/bible/bsb/mark/chapter-12/), [Luke 20:19-44](/bible/bsb/luke/chapter-20/) |
-| 26 | [Matthew 23](/bible/bsb/matthew/chapter-23/), [Mark 12:38-44](/bible/bsb/mark/chapter-12/), [Luke 20:45-47](/bible/bsb/luke/chapter-20/), [Luke 21:1-4](/bible/bsb/luke/chapter-21/) |
-| 27 | [Matthew 24](/bible/bsb/matthew/chapter-24/), [Mark 13](/bible/bsb/mark/chapter-13/), [Luke 21:5-38](/bible/bsb/luke/chapter-21/) |
-| 28 | [Matthew 25](/bible/bsb/matthew/chapter-25/) |
-| 29 | [John 12:20-50](/bible/bsb/john/chapter-12/), [John 13](/bible/bsb/john/chapter-13/), [John 14](/bible/bsb/john/chapter-14/) |
-| 30 | [John 15](/bible/bsb/john/chapter-15/), [John 16](/bible/bsb/john/chapter-16/), [John 17](/bible/bsb/john/chapter-17/) |
+| 1 | [Matthew 17:14-27](/bible/bsb/matthew/chapter-17/), [Matthew 18](/bible/bsb/matthew/chapter-18/), [Mark 9:14-50](/bible/bsb/mark/chapter-9/), [Luke 9:37-62](/bible/bsb/luke/chapter-9/) |
+| 2 | [John 7](/bible/bsb/john/chapter-7/), [John 8](/bible/bsb/john/chapter-8/) |
+| 3 | [John 9](/bible/bsb/john/chapter-9/), [John 10](/bible/bsb/john/chapter-10/) |
+| 4 | [Luke 10](/bible/bsb/luke/chapter-10/), [Luke 11](/bible/bsb/luke/chapter-11/) |
+| 5 | [Luke 12](/bible/bsb/luke/chapter-12/), [Luke 13](/bible/bsb/luke/chapter-13/) |
+| 6 | [Luke 14](/bible/bsb/luke/chapter-14/), [Luke 15](/bible/bsb/luke/chapter-15/) |
+| 7 | [Luke 16](/bible/bsb/luke/chapter-16/), [Luke 17](/bible/bsb/luke/chapter-17/) |
+| 8 | [John 11](/bible/bsb/john/chapter-11/), [Luke 18:1-14](/bible/bsb/luke/chapter-18/) |
+| 9 | [Matthew 19](/bible/bsb/matthew/chapter-19/), [Matthew 20:1-16](/bible/bsb/matthew/chapter-20/), [Mark 10:1-31](/bible/bsb/mark/chapter-10/), [Luke 18:15-43](/bible/bsb/luke/chapter-18/) |
+| 10 | [Matthew 20:17-34](/bible/bsb/matthew/chapter-20/), [Matthew 21:1-11](/bible/bsb/matthew/chapter-21/), [Mark 10:32-52](/bible/bsb/mark/chapter-10/), [Mark 11:1-11](/bible/bsb/mark/chapter-11/), [Luke 19:1-44](/bible/bsb/luke/chapter-19/), [John 12:1-19](/bible/bsb/john/chapter-12/) |
+| 11 | [Matthew 21:12-46](/bible/bsb/matthew/chapter-21/), [Matthew 22:1-14](/bible/bsb/matthew/chapter-22/), [Mark 11:12-33](/bible/bsb/mark/chapter-11/), [Mark 12:1-12](/bible/bsb/mark/chapter-12/), [Luke 19:45-48](/bible/bsb/luke/chapter-19/), [Luke 20:1-18](/bible/bsb/luke/chapter-20/) |
+| 12 | [Matthew 22:15-46](/bible/bsb/matthew/chapter-22/), [Matthew 23](/bible/bsb/matthew/chapter-23/), [Mark 12:13-44](/bible/bsb/mark/chapter-12/), [Luke 20:19-47](/bible/bsb/luke/chapter-20/), [Luke 21:1-4](/bible/bsb/luke/chapter-21/) |
+| 13 | [Matthew 24](/bible/bsb/matthew/chapter-24/), [Matthew 25](/bible/bsb/matthew/chapter-25/), [Mark 13](/bible/bsb/mark/chapter-13/), [Luke 21:5-38](/bible/bsb/luke/chapter-21/) |
+| 14 | [John 12:20-50](/bible/bsb/john/chapter-12/), [John 13](/bible/bsb/john/chapter-13/), [John 14](/bible/bsb/john/chapter-14/), [John 15](/bible/bsb/john/chapter-15/), [John 16](/bible/bsb/john/chapter-16/), [John 17](/bible/bsb/john/chapter-17/) |
+| 15 | [Matthew 26](/bible/bsb/matthew/chapter-26/), [Mark 14](/bible/bsb/mark/chapter-14/), [Luke 22](/bible/bsb/luke/chapter-22/), [John 18:1-27](/bible/bsb/john/chapter-18/) |
+| 16 | [Matthew 27](/bible/bsb/matthew/chapter-27/), [Mark 15](/bible/bsb/mark/chapter-15/), [Luke 23](/bible/bsb/luke/chapter-23/), [John 18:28-40](/bible/bsb/john/chapter-18/), [John 19](/bible/bsb/john/chapter-19/) |
+| 17 | [Matthew 28](/bible/bsb/matthew/chapter-28/), [Mark 16](/bible/bsb/mark/chapter-16/), [Luke 24](/bible/bsb/luke/chapter-24/), [John 20](/bible/bsb/john/chapter-20/), [John 21](/bible/bsb/john/chapter-21/) |
+| 18 | [Acts 1](/bible/bsb/acts/chapter-1/), [Acts 2](/bible/bsb/acts/chapter-2/), [Acts 3](/bible/bsb/acts/chapter-3/) |
+| 19 | [Acts 4](/bible/bsb/acts/chapter-4/), [Acts 5](/bible/bsb/acts/chapter-5/), [Acts 6](/bible/bsb/acts/chapter-6/) |
+| 20 | [Acts 7](/bible/bsb/acts/chapter-7/), [Acts 8](/bible/bsb/acts/chapter-8/) |
+| 21 | [Acts 9](/bible/bsb/acts/chapter-9/), [Acts 10](/bible/bsb/acts/chapter-10/) |
+| 22 | [Acts 11](/bible/bsb/acts/chapter-11/), [Acts 12](/bible/bsb/acts/chapter-12/) |
+| 23 | [Acts 13](/bible/bsb/acts/chapter-13/), [Acts 14](/bible/bsb/acts/chapter-14/) |
+| 24 | [James 1](/bible/bsb/james/chapter-1/), [James 2](/bible/bsb/james/chapter-2/), [James 3](/bible/bsb/james/chapter-3/), [James 4](/bible/bsb/james/chapter-4/), [James 5](/bible/bsb/james/chapter-5/) |
+| 25 | [Acts 15](/bible/bsb/acts/chapter-15/), [Acts 16](/bible/bsb/acts/chapter-16/) |
+| 26 | [Galatians 1](/bible/bsb/galatians/chapter-1/), [Galatians 2](/bible/bsb/galatians/chapter-2/), [Galatians 3](/bible/bsb/galatians/chapter-3/), [Galatians 4](/bible/bsb/galatians/chapter-4/), [Galatians 5](/bible/bsb/galatians/chapter-5/), [Galatians 6](/bible/bsb/galatians/chapter-6/) |
+| 27 | [Acts 17](/bible/bsb/acts/chapter-17/), [Acts 18:1-18](/bible/bsb/acts/chapter-18/) |
+| 28 | [1 Thessalonians 1](/bible/bsb/1-thessalonians/chapter-1/), [1 Thessalonians 2](/bible/bsb/1-thessalonians/chapter-2/), [1 Thessalonians 3](/bible/bsb/1-thessalonians/chapter-3/), [1 Thessalonians 4](/bible/bsb/1-thessalonians/chapter-4/), [1 Thessalonians 5](/bible/bsb/1-thessalonians/chapter-5/) |
+| 29 | [2 Thessalonians 1](/bible/bsb/2-thessalonians/chapter-1/), [2 Thessalonians 2](/bible/bsb/2-thessalonians/chapter-2/), [2 Thessalonians 3](/bible/bsb/2-thessalonians/chapter-3/), [Acts 18:19-28](/bible/bsb/acts/chapter-18/) |
+| 30 | [Acts 19](/bible/bsb/acts/chapter-19/) |
 
 ## December
 
-The final month covers the crucifixion and resurrection of Jesus, the birth of the early church in Acts, and the letters of Paul and James.
+The final month covers 1–2 Corinthians, Romans, Paul's journey to Rome in Acts, the Prison and Pastoral Epistles, the General and Johannine Epistles, and the book of Revelation.
 
 | Day | Readings |
 | --- | --- |
-| 1 | [Matthew 26:1-46](/bible/bsb/matthew/chapter-26/), [Mark 14:1-42](/bible/bsb/mark/chapter-14/), [Luke 22:1-46](/bible/bsb/luke/chapter-22/) |
-| 2 | [Matthew 26:47-75](/bible/bsb/matthew/chapter-26/), [Mark 14:43-72](/bible/bsb/mark/chapter-14/), [Luke 22:47-71](/bible/bsb/luke/chapter-22/), [John 18:1-27](/bible/bsb/john/chapter-18/) |
-| 3 | [Matthew 27:1-31](/bible/bsb/matthew/chapter-27/), [Mark 15:1-20](/bible/bsb/mark/chapter-15/), [Luke 23:1-25](/bible/bsb/luke/chapter-23/), [John 18:28-40](/bible/bsb/john/chapter-18/), [John 19:1-16](/bible/bsb/john/chapter-19/) |
-| 4 | [Matthew 27:32-66](/bible/bsb/matthew/chapter-27/), [Mark 15:21-47](/bible/bsb/mark/chapter-15/), [Luke 23:26-56](/bible/bsb/luke/chapter-23/), [John 19:17-42](/bible/bsb/john/chapter-19/) |
-| 5 | [Matthew 28](/bible/bsb/matthew/chapter-28/), [Mark 16](/bible/bsb/mark/chapter-16/), [Luke 24](/bible/bsb/luke/chapter-24/), [John 20](/bible/bsb/john/chapter-20/), [John 21](/bible/bsb/john/chapter-21/) |
-| 6 | [Acts 1](/bible/bsb/acts/chapter-1/), [Acts 2](/bible/bsb/acts/chapter-2/) |
-| 7 | [Acts 3](/bible/bsb/acts/chapter-3/), [Acts 4](/bible/bsb/acts/chapter-4/) |
-| 8 | [Acts 5](/bible/bsb/acts/chapter-5/), [Acts 6](/bible/bsb/acts/chapter-6/) |
-| 9 | [Acts 7](/bible/bsb/acts/chapter-7/), [Acts 8](/bible/bsb/acts/chapter-8/) |
-| 10 | [Acts 9](/bible/bsb/acts/chapter-9/), [Acts 10](/bible/bsb/acts/chapter-10/) |
-| 11 | [Acts 11](/bible/bsb/acts/chapter-11/), [Acts 12](/bible/bsb/acts/chapter-12/) |
-| 12 | [Acts 13](/bible/bsb/acts/chapter-13/), [Acts 14](/bible/bsb/acts/chapter-14/) |
-| 13 | [James 1](/bible/bsb/james/chapter-1/), [James 2](/bible/bsb/james/chapter-2/), [James 3](/bible/bsb/james/chapter-3/), [James 4](/bible/bsb/james/chapter-4/), [James 5](/bible/bsb/james/chapter-5/) |
-| 14 | [Acts 15](/bible/bsb/acts/chapter-15/), [Acts 16](/bible/bsb/acts/chapter-16/) |
-| 15 | [Galatians 1](/bible/bsb/galatians/chapter-1/), [Galatians 2](/bible/bsb/galatians/chapter-2/), [Galatians 3](/bible/bsb/galatians/chapter-3/), [Galatians 4](/bible/bsb/galatians/chapter-4/), [Galatians 5](/bible/bsb/galatians/chapter-5/), [Galatians 6](/bible/bsb/galatians/chapter-6/) |
-| 16 | [Acts 17](/bible/bsb/acts/chapter-17/), [Acts 18:1-18](/bible/bsb/acts/chapter-18/) |
-| 17 | [1-Thessalonians 1](/bible/bsb/1-thessalonians/chapter-1/), [1-Thessalonians 2](/bible/bsb/1-thessalonians/chapter-2/), [1-Thessalonians 3](/bible/bsb/1-thessalonians/chapter-3/), [1-Thessalonians 4](/bible/bsb/1-thessalonians/chapter-4/), [1-Thessalonians 5](/bible/bsb/1-thessalonians/chapter-5/) |
-| 18 | [2-Thessalonians 1](/bible/bsb/2-thessalonians/chapter-1/), [2-Thessalonians 2](/bible/bsb/2-thessalonians/chapter-2/), [2-Thessalonians 3](/bible/bsb/2-thessalonians/chapter-3/) |
-| 19 | [Acts 18:19-28](/bible/bsb/acts/chapter-18/), [Acts 19:1-41](/bible/bsb/acts/chapter-19/) |
-| 20 | [1-Corinthians 1](/bible/bsb/1-corinthians/chapter-1/), [1-Corinthians 2](/bible/bsb/1-corinthians/chapter-2/), [1-Corinthians 3](/bible/bsb/1-corinthians/chapter-3/), [1-Corinthians 4](/bible/bsb/1-corinthians/chapter-4/), [1-Corinthians 5](/bible/bsb/1-corinthians/chapter-5/), [1-Corinthians 6](/bible/bsb/1-corinthians/chapter-6/), [1-Corinthians 7](/bible/bsb/1-corinthians/chapter-7/), [1-Corinthians 8](/bible/bsb/1-corinthians/chapter-8/) |
-| 21 | [1-Corinthians 9](/bible/bsb/1-corinthians/chapter-9/), [1-Corinthians 10](/bible/bsb/1-corinthians/chapter-10/), [1-Corinthians 11](/bible/bsb/1-corinthians/chapter-11/), [1-Corinthians 12](/bible/bsb/1-corinthians/chapter-12/), [1-Corinthians 13](/bible/bsb/1-corinthians/chapter-13/), [1-Corinthians 14](/bible/bsb/1-corinthians/chapter-14/), [1-Corinthians 15](/bible/bsb/1-corinthians/chapter-15/), [1-Corinthians 16](/bible/bsb/1-corinthians/chapter-16/) |
-| 22 | [2-Corinthians 1](/bible/bsb/2-corinthians/chapter-1/), [2-Corinthians 2](/bible/bsb/2-corinthians/chapter-2/), [2-Corinthians 3](/bible/bsb/2-corinthians/chapter-3/), [2-Corinthians 4](/bible/bsb/2-corinthians/chapter-4/), [2-Corinthians 5](/bible/bsb/2-corinthians/chapter-5/), [2-Corinthians 6](/bible/bsb/2-corinthians/chapter-6/), [2-Corinthians 7](/bible/bsb/2-corinthians/chapter-7/) |
-| 23 | [2-Corinthians 8](/bible/bsb/2-corinthians/chapter-8/), [2-Corinthians 9](/bible/bsb/2-corinthians/chapter-9/), [2-Corinthians 10](/bible/bsb/2-corinthians/chapter-10/), [2-Corinthians 11](/bible/bsb/2-corinthians/chapter-11/), [2-Corinthians 12](/bible/bsb/2-corinthians/chapter-12/), [2-Corinthians 13](/bible/bsb/2-corinthians/chapter-13/) |
-| 24 | [Romans 1](/bible/bsb/romans/chapter-1/), [Romans 2](/bible/bsb/romans/chapter-2/), [Romans 3](/bible/bsb/romans/chapter-3/), [Romans 4](/bible/bsb/romans/chapter-4/) |
-| 25 | [Romans 5](/bible/bsb/romans/chapter-5/), [Romans 6](/bible/bsb/romans/chapter-6/), [Romans 7](/bible/bsb/romans/chapter-7/), [Romans 8](/bible/bsb/romans/chapter-8/) |
-| 26 | [Romans 9](/bible/bsb/romans/chapter-9/), [Romans 10](/bible/bsb/romans/chapter-10/), [Romans 11](/bible/bsb/romans/chapter-11/) |
-| 27 | [Romans 12](/bible/bsb/romans/chapter-12/), [Romans 13](/bible/bsb/romans/chapter-13/), [Romans 14](/bible/bsb/romans/chapter-14/), [Romans 15](/bible/bsb/romans/chapter-15/), [Romans 16](/bible/bsb/romans/chapter-16/) |
-| 28 | [Acts 20](/bible/bsb/acts/chapter-20/), [Acts 21](/bible/bsb/acts/chapter-21/) |
-| 29 | [Acts 22](/bible/bsb/acts/chapter-22/), [Acts 23](/bible/bsb/acts/chapter-23/), [Acts 24](/bible/bsb/acts/chapter-24/) |
-| 30 | [Acts 25](/bible/bsb/acts/chapter-25/), [Acts 26](/bible/bsb/acts/chapter-26/) |
-| 31 | [Acts 27](/bible/bsb/acts/chapter-27/), [Acts 28](/bible/bsb/acts/chapter-28/) |
+| 1 | [1 Corinthians 1](/bible/bsb/1-corinthians/chapter-1/), [1 Corinthians 2](/bible/bsb/1-corinthians/chapter-2/), [1 Corinthians 3](/bible/bsb/1-corinthians/chapter-3/), [1 Corinthians 4](/bible/bsb/1-corinthians/chapter-4/) |
+| 2 | [1 Corinthians 5](/bible/bsb/1-corinthians/chapter-5/), [1 Corinthians 6](/bible/bsb/1-corinthians/chapter-6/), [1 Corinthians 7](/bible/bsb/1-corinthians/chapter-7/), [1 Corinthians 8](/bible/bsb/1-corinthians/chapter-8/) |
+| 3 | [1 Corinthians 9](/bible/bsb/1-corinthians/chapter-9/), [1 Corinthians 10](/bible/bsb/1-corinthians/chapter-10/), [1 Corinthians 11](/bible/bsb/1-corinthians/chapter-11/), [1 Corinthians 12](/bible/bsb/1-corinthians/chapter-12/) |
+| 4 | [1 Corinthians 13](/bible/bsb/1-corinthians/chapter-13/), [1 Corinthians 14](/bible/bsb/1-corinthians/chapter-14/), [1 Corinthians 15](/bible/bsb/1-corinthians/chapter-15/), [1 Corinthians 16](/bible/bsb/1-corinthians/chapter-16/) |
+| 5 | [2 Corinthians 1](/bible/bsb/2-corinthians/chapter-1/), [2 Corinthians 2](/bible/bsb/2-corinthians/chapter-2/), [2 Corinthians 3](/bible/bsb/2-corinthians/chapter-3/), [2 Corinthians 4](/bible/bsb/2-corinthians/chapter-4/) |
+| 6 | [2 Corinthians 5](/bible/bsb/2-corinthians/chapter-5/), [2 Corinthians 6](/bible/bsb/2-corinthians/chapter-6/), [2 Corinthians 7](/bible/bsb/2-corinthians/chapter-7/), [2 Corinthians 8](/bible/bsb/2-corinthians/chapter-8/), [2 Corinthians 9](/bible/bsb/2-corinthians/chapter-9/) |
+| 7 | [2 Corinthians 10](/bible/bsb/2-corinthians/chapter-10/), [2 Corinthians 11](/bible/bsb/2-corinthians/chapter-11/), [2 Corinthians 12](/bible/bsb/2-corinthians/chapter-12/), [2 Corinthians 13](/bible/bsb/2-corinthians/chapter-13/) |
+| 8 | [Romans 1](/bible/bsb/romans/chapter-1/), [Romans 2](/bible/bsb/romans/chapter-2/), [Romans 3](/bible/bsb/romans/chapter-3/), [Romans 4](/bible/bsb/romans/chapter-4/) |
+| 9 | [Romans 5](/bible/bsb/romans/chapter-5/), [Romans 6](/bible/bsb/romans/chapter-6/), [Romans 7](/bible/bsb/romans/chapter-7/), [Romans 8](/bible/bsb/romans/chapter-8/) |
+| 10 | [Romans 9](/bible/bsb/romans/chapter-9/), [Romans 10](/bible/bsb/romans/chapter-10/), [Romans 11](/bible/bsb/romans/chapter-11/), [Romans 12](/bible/bsb/romans/chapter-12/) |
+| 11 | [Romans 13](/bible/bsb/romans/chapter-13/), [Romans 14](/bible/bsb/romans/chapter-14/), [Romans 15](/bible/bsb/romans/chapter-15/), [Romans 16](/bible/bsb/romans/chapter-16/) |
+| 12 | [Acts 20](/bible/bsb/acts/chapter-20/), [Acts 21](/bible/bsb/acts/chapter-21/), [Acts 22](/bible/bsb/acts/chapter-22/) |
+| 13 | [Acts 23](/bible/bsb/acts/chapter-23/), [Acts 24](/bible/bsb/acts/chapter-24/), [Acts 25](/bible/bsb/acts/chapter-25/) |
+| 14 | [Acts 26](/bible/bsb/acts/chapter-26/), [Acts 27](/bible/bsb/acts/chapter-27/), [Acts 28](/bible/bsb/acts/chapter-28/) |
+| 15 | [Ephesians 1](/bible/bsb/ephesians/chapter-1/), [Ephesians 2](/bible/bsb/ephesians/chapter-2/), [Ephesians 3](/bible/bsb/ephesians/chapter-3/) |
+| 16 | [Ephesians 4](/bible/bsb/ephesians/chapter-4/), [Ephesians 5](/bible/bsb/ephesians/chapter-5/), [Ephesians 6](/bible/bsb/ephesians/chapter-6/) |
+| 17 | [Philippians 1](/bible/bsb/philippians/chapter-1/), [Philippians 2](/bible/bsb/philippians/chapter-2/), [Philippians 3](/bible/bsb/philippians/chapter-3/), [Philippians 4](/bible/bsb/philippians/chapter-4/) |
+| 18 | [Colossians 1](/bible/bsb/colossians/chapter-1/), [Colossians 2](/bible/bsb/colossians/chapter-2/), [Colossians 3](/bible/bsb/colossians/chapter-3/), [Colossians 4](/bible/bsb/colossians/chapter-4/), [Philemon 1](/bible/bsb/philemon/chapter-1/) |
+| 19 | [1 Timothy 1](/bible/bsb/1-timothy/chapter-1/), [1 Timothy 2](/bible/bsb/1-timothy/chapter-2/), [1 Timothy 3](/bible/bsb/1-timothy/chapter-3/) |
+| 20 | [1 Timothy 4](/bible/bsb/1-timothy/chapter-4/), [1 Timothy 5](/bible/bsb/1-timothy/chapter-5/), [1 Timothy 6](/bible/bsb/1-timothy/chapter-6/) |
+| 21 | [Titus 1](/bible/bsb/titus/chapter-1/), [Titus 2](/bible/bsb/titus/chapter-2/), [Titus 3](/bible/bsb/titus/chapter-3/), [1 Peter 1](/bible/bsb/1-peter/chapter-1/), [1 Peter 2](/bible/bsb/1-peter/chapter-2/) |
+| 22 | [1 Peter 3](/bible/bsb/1-peter/chapter-3/), [1 Peter 4](/bible/bsb/1-peter/chapter-4/), [1 Peter 5](/bible/bsb/1-peter/chapter-5/) |
+| 23 | [Hebrews 1](/bible/bsb/hebrews/chapter-1/), [Hebrews 2](/bible/bsb/hebrews/chapter-2/), [Hebrews 3](/bible/bsb/hebrews/chapter-3/), [Hebrews 4](/bible/bsb/hebrews/chapter-4/) |
+| 24 | [Hebrews 5](/bible/bsb/hebrews/chapter-5/), [Hebrews 6](/bible/bsb/hebrews/chapter-6/), [Hebrews 7](/bible/bsb/hebrews/chapter-7/), [Hebrews 8](/bible/bsb/hebrews/chapter-8/) |
+| 25 | [Hebrews 9](/bible/bsb/hebrews/chapter-9/), [Hebrews 10](/bible/bsb/hebrews/chapter-10/), [Hebrews 11](/bible/bsb/hebrews/chapter-11/) |
+| 26 | [Hebrews 12](/bible/bsb/hebrews/chapter-12/), [Hebrews 13](/bible/bsb/hebrews/chapter-13/), [2 Timothy 1](/bible/bsb/2-timothy/chapter-1/), [2 Timothy 2](/bible/bsb/2-timothy/chapter-2/), [2 Timothy 3](/bible/bsb/2-timothy/chapter-3/), [2 Timothy 4](/bible/bsb/2-timothy/chapter-4/) |
+| 27 | [2 Peter 1](/bible/bsb/2-peter/chapter-1/), [2 Peter 2](/bible/bsb/2-peter/chapter-2/), [2 Peter 3](/bible/bsb/2-peter/chapter-3/), [Jude 1](/bible/bsb/jude/chapter-1/) |
+| 28 | [1 John 1](/bible/bsb/1-john/chapter-1/), [1 John 2](/bible/bsb/1-john/chapter-2/), [1 John 3](/bible/bsb/1-john/chapter-3/), [1 John 4](/bible/bsb/1-john/chapter-4/), [1 John 5](/bible/bsb/1-john/chapter-5/), [2 John 1](/bible/bsb/2-john/chapter-1/), [3 John 1](/bible/bsb/3-john/chapter-1/) |
+| 29 | [Revelation 1](/bible/bsb/revelation/chapter-1/), [Revelation 2](/bible/bsb/revelation/chapter-2/), [Revelation 3](/bible/bsb/revelation/chapter-3/), [Revelation 4](/bible/bsb/revelation/chapter-4/), [Revelation 5](/bible/bsb/revelation/chapter-5/), [Revelation 6](/bible/bsb/revelation/chapter-6/), [Revelation 7](/bible/bsb/revelation/chapter-7/) |
+| 30 | [Revelation 8](/bible/bsb/revelation/chapter-8/), [Revelation 9](/bible/bsb/revelation/chapter-9/), [Revelation 10](/bible/bsb/revelation/chapter-10/), [Revelation 11](/bible/bsb/revelation/chapter-11/), [Revelation 12](/bible/bsb/revelation/chapter-12/), [Revelation 13](/bible/bsb/revelation/chapter-13/), [Revelation 14](/bible/bsb/revelation/chapter-14/), [Revelation 15](/bible/bsb/revelation/chapter-15/) |
+| 31 | [Revelation 16](/bible/bsb/revelation/chapter-16/), [Revelation 17](/bible/bsb/revelation/chapter-17/), [Revelation 18](/bible/bsb/revelation/chapter-18/), [Revelation 19](/bible/bsb/revelation/chapter-19/), [Revelation 20](/bible/bsb/revelation/chapter-20/), [Revelation 21](/bible/bsb/revelation/chapter-21/), [Revelation 22](/bible/bsb/revelation/chapter-22/) |
