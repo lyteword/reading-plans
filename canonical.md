@@ -19,7 +19,7 @@ Key features:
 
 ## January
 
-In the month of January, the canonical reading plan guides you through Exodus, Genesis, and Leviticus. Use these readings for your daily scripture study and reflection.
+In the month of January, the canonical reading plan guides you through Genesis, Exodus, and Leviticus. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -57,7 +57,7 @@ In the month of January, the canonical reading plan guides you through Exodus, G
 
 ## February
 
-In the month of February, the canonical reading plan guides you through Deuteronomy, Leviticus, and Numbers. Use these readings for your daily scripture study and reflection.
+In the month of February, the canonical reading plan guides you through Leviticus, Numbers, and Deuteronomy. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -92,7 +92,7 @@ In the month of February, the canonical reading plan guides you through Deuteron
 
 ## March
 
-In the month of March, the canonical reading plan guides you through 1 Kings, 1 Samuel, 2 Samuel, Deuteronomy, Joshua, Judges, and Ruth. Use these readings for your daily scripture study and reflection.
+In the month of March, the canonical reading plan guides you through Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, and 1 Kings. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -130,7 +130,7 @@ In the month of March, the canonical reading plan guides you through 1 Kings, 1 
 
 ## April
 
-In the month of April, the canonical reading plan guides you through 1 Chronicles, 1 Kings, 2 Chronicles, 2 Kings, Ezra, and Nehemiah. Use these readings for your daily scripture study and reflection.
+In the month of April, the canonical reading plan guides you through 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, and Nehemiah. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -167,7 +167,7 @@ In the month of April, the canonical reading plan guides you through 1 Chronicle
 
 ## May
 
-In the month of May, the canonical reading plan guides you through Esther, Job, Nehemiah, and Psalms. Use these readings for your daily scripture study and reflection.
+In the month of May, the canonical reading plan guides you through Nehemiah, Esther, Job, and Psalms. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -205,7 +205,7 @@ In the month of May, the canonical reading plan guides you through Esther, Job, 
 
 ## June
 
-In the month of June, the canonical reading plan guides you through Proverbs, and Psalms. Use these readings for your daily scripture study and reflection.
+In the month of June, the canonical reading plan guides you through Psalms and Proverbs. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -242,7 +242,7 @@ In the month of June, the canonical reading plan guides you through Proverbs, an
 
 ## July
 
-In the month of July, the canonical reading plan guides you through Ecclesiastes, Isaiah, Proverbs, and Song of Solomon. Use these readings for your daily scripture study and reflection.
+In the month of July, the canonical reading plan guides you through Proverbs, Ecclesiastes, Song of Solomon, and Isaiah. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -280,7 +280,7 @@ In the month of July, the canonical reading plan guides you through Ecclesiastes
 
 ## August
 
-In the month of August, the canonical reading plan guides you through Ezekiel, Isaiah, Jeremiah, and Lamentations. Use these readings for your daily scripture study and reflection.
+In the month of August, the canonical reading plan guides you through Isaiah, Jeremiah, Lamentations, and Ezekiel. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -318,7 +318,7 @@ In the month of August, the canonical reading plan guides you through Ezekiel, I
 
 ## September
 
-In the month of September, the canonical reading plan guides you through Amos, Daniel, Ezekiel, Habakkuk, Haggai, Hosea, Joel, Jonah, Micah, Nahum, Obadiah, and Zephaniah. Use these readings for your daily scripture study and reflection.
+In the month of September, the canonical reading plan guides you through Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, and Haggai. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -355,7 +355,7 @@ In the month of September, the canonical reading plan guides you through Amos, D
 
 ## October
 
-In the month of October, the canonical reading plan guides you through John, Luke, Malachi, Mark, Matthew, and Zechariah. Use these readings for your daily scripture study and reflection.
+In the month of October, the canonical reading plan guides you through Zechariah, Malachi, Matthew, Mark, Luke, and John. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -393,7 +393,7 @@ In the month of October, the canonical reading plan guides you through John, Luk
 
 ## November
 
-In the month of November, the canonical reading plan guides you through 1 Corinthians, 2 Corinthians, Acts, Galatians, John, and Romans. Use these readings for your daily scripture study and reflection.
+In the month of November, the canonical reading plan guides you through John, Acts, Romans, 1 Corinthians, 2 Corinthians, and Galatians. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
@@ -430,7 +430,7 @@ In the month of November, the canonical reading plan guides you through 1 Corint
 
 ## December
 
-In the month of December, the canonical reading plan guides you through 1 John, 1 Peter, 1 Thessalonians, 1 Timothy, 2 John, 2 Peter, 2 Thessalonians, 2 Timothy, 3 John, Colossians, Ephesians, Hebrews, James, Jude, Philemon, Philippians, Revelation, and Titus. Use these readings for your daily scripture study and reflection.
+In the month of December, the canonical reading plan guides you through Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, and Revelation. Use these readings for your daily scripture study and reflection.
 
 | Day | Reading |
 | :--- | :--- |
